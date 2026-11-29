@@ -1,79 +1,133 @@
-# Sumativa 1 — MCDI503 · Grupo 10
+# Exploración inicial de la supervivencia en el Titanic
 
-Avance del Proyecto Fase 1: EDA reproducible del dataset `titanic` (seaborn).
+**MCDI503 · Exploración Inteligente para la Ciencia de Datos** — Avance del Proyecto, Fase 1 (Evaluación Sumativa 1)
 
-**Integrantes:** José Ignacio Rodríguez Cisternas · Sebastian Andrés Rojas Araya · Yerko Gallardo Miranda
-**Docente:** Sergio Paraíso Medina · **Entrega en Canvas:** domingo 29-11-2026, 23:59 (cierre interno 18:00)
+Análisis exploratorio de datos (EDA) **reproducible y documentado** del conjunto `titanic`. Caracteriza la calidad de los datos y describe cómo se distribuyen la edad, la tarifa y la supervivencia observada según sexo y clase. Cada decisión queda registrada con su motivo y su resultado intermedio, y cada cifra citada se verifica automáticamente al final de la ejecución.
 
-## Estructura
+| Campo | Detalle |
+|---|---|
+| **Equipo** | Grupo 10 · José Ignacio Rodríguez Cisternas · Sebastian Andrés Rojas Araya · Yerko Gallardo Miranda |
+| **Docente** | Sergio Paraíso Medina |
+| **Fecha** | 29 de noviembre de 2026 |
+| **Entregables** | `mcdi503_f1_sumativo_grupo10.ipynb` (notebook ejecutado) · `mcdi503_f1_sumativo_grupo10.pdf` (informe de 3 páginas) |
+
+---
+
+## Objetivo y preguntas
+
+> Caracterizar la estructura y la calidad del conjunto de datos `titanic` y describir cómo se distribuyen la edad, la tarifa y la supervivencia observada según sexo y clase, con decisiones documentadas y un flujo reproducible de principio a fin.
+
+| Id | Pregunta exploratoria | Dónde se responde |
+|---|---|---|
+| **P1** | ¿Qué problemas de calidad presentan las variables clave y cómo condicionan el análisis? | §III.4 → §VI.1 |
+| **P2** | ¿Cómo se distribuyen la edad y la tarifa? | §IV.1 → §VI.2 |
+| **P3** | ¿Cómo varía la supervivencia observada según sexo y clase? | §IV.3 → §VI.3 |
+
+**Alcance:** primer ciclo de EDA **descriptivo**. No incluye modelos predictivos, inferencia estadística ni imputación.
+
+## Datos
+
+- **Fuente:** `titanic` del repositorio [seaborn-data](https://github.com/mwaskom/seaborn-data), el mismo archivo que entrega `seaborn.load_dataset("titanic")` (Waskom, 2021). Es el subconjunto de entrenamiento difundido por Kaggle.
+- **Unidad de observación:** un pasajero por fila: **891 pasajeros × 15 variables**. No incluye a la tripulación.
+- **Copia congelada:** `data/raw/titanic_seaborn.csv`, con huella SHA-256 `81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2`.
+
+## Estructura del repositorio
 
 ```
 sumativa1/
 ├── notebooks/
-│   └── mcdi503_f1_sumativo_grupo10.ipynb    # notebook entregable (secciones I–VIII)
-├── informe/
-│   └── mcdi503_f1_sumativo_grupo10_borrador.docx   # borrador del PDF (apartados I–IX)
-├── data/raw/titanic_seaborn.csv             # copia congelada de la fuente (si falta, el notebook la descarga y verifica)
-└── docs/                                    # instrucciones y planificación de la evaluación
+│   └── mcdi503_f1_sumativo_grupo10.ipynb   # notebook ejecutado (secciones I–VIII)
+├── informe/                                # fuente del informe PDF (plantilla institucional, apartados I–IX)
+├── data/raw/
+│   └── titanic_seaborn.csv                 # copia congelada de la fuente
+└── docs/                                   # instrucciones, rúbrica y plantilla de la evaluación
 ```
+
+| Sección del notebook | Contenido |
+|---|---|
+| I. Identificación | Proyecto, equipo, datos y propósito |
+| II. Contexto y objetivo | Problema, objetivo, P1–P3, alcance, supuestos y limitaciones preliminares |
+| III. Carga y revisión | Entorno, carga verificada, diccionario de variables y diagnóstico de calidad en cuatro dimensiones |
+| IV. Exploración preliminar | Distribuciones de edad y tarifa, disponibilidad de datos por clase y composición de la muestra |
+| V. Decisiones y transformaciones | Registro D1–D11 y comprobación del antes y después de cada transformación |
+| VI. Resultados | Respuestas a P1, P2 y P3 con sus tablas y figuras |
+| VII. Supuestos y limitaciones | S1–S4, L1–L6 y pendientes para las fases siguientes |
+| VIII. Cierre | Síntesis, hallazgos, comprobación final (13 verificaciones) y referencias |
 
 ## Cómo reproducir
 
 Requiere [uv](https://docs.astral.sh/uv/). Desde la raíz del repositorio:
 
 ```bash
-uv sync                                       # instala las versiones fijadas en uv.lock (Python 3.14)
+uv sync      # instala Python 3.14 y las versiones exactas fijadas en uv.lock
 uv run jupyter nbconvert --to notebook --execute --inplace sumativa1/notebooks/mcdi503_f1_sumativo_grupo10.ipynb
 ```
 
-También se puede abrir en Jupyter o VS Code con el kernel de `.venv` y usar *Restart & Run All*.
+También puede abrirse en Jupyter o VS Code con el kernel de `.venv` y ejecutarse con *Restart & Run All*.
 
-- La ejecución lee `data/raw/titanic_seaborn.csv`, la copia congelada incluida en el repositorio; no requiere internet una vez instalado el entorno. Si la copia no está (por ejemplo, al ejecutar solo el `.ipynb`), el notebook descarga los bytes originales de seaborn-data y los guarda solo si la huella coincide.
-- El notebook verifica la huella SHA-256 de la fuente (`81787d32…`) y las dimensiones (891 × 15). Si la copia local cambia, se detiene antes de cargar los datos.
+### Garantías de reproducibilidad
 
-## Estado por bloque
+- **Datos de entrada fijos:** se verifica la huella SHA-256 antes de interpretar los datos. Si falta la copia local, el notebook descarga los bytes originales y los guarda solo si la huella coincide. Una vez instalado el entorno, no se necesita conexión a internet.
+- **Entorno fijado:** `uv.lock` fija las versiones exactas, y la Tabla 3.1 registra las versiones con las que se ejecutó el notebook.
+- **Entrada intacta:** `df_raw` conserva los datos originales y todas las transformaciones se aplican sobre la copia de trabajo `df`.
+- **Cifras verificadas:** las tablas de calidad y de limitaciones se calculan, no se escriben a mano. La Tabla 8.1 detiene la ejecución si los datos o cualquier cifra citada en el notebook o en el informe dejan de coincidir.
+- **Rutas relativas:** la ejecución completa desde un kernel limpio termina sin errores ni advertencias.
 
-| Bloque | Responsable | Notebook | Informe | Estado |
-|---|---|---|---|---|
-| 1. Diseño, carga y diagnóstico | José | I, II, III (+ registro D1–D6 en V.1) | I, II, III | ✅ Listo |
-| 2. Transformaciones, exploración y resultados | Sebastián | IV, V, VI completas | IV, V, VIII integrados en el DOCX | Listo para traspaso |
-| 3. Verificación, integración y entrega | Yerko | VII, VIII + ejecución limpia | VI, VII, IX + PDF final | 🔄 Integrado; falta PDF final y entrega |
+## Hallazgos principales
 
-## Traspaso Bloque 1 → Bloque 2 (checklist de Sebastián)
+**P1 — Calidad.**
 
-- [x] `uv sync` y ejecutar el notebook completo sin errores.
-- [x] Verificar que se reproducen las dimensiones **891 × 15** y la huella **SHA-256** (§III.2).
-- [x] Verificar que se reproduce la tabla de faltantes (Tabla 3.4): `deck` 688, `age` 177, `embarked`/`embark_town` 2.
-- [x] Verificar que se reproduce el resumen de calidad (Tabla 3.9).
-- [x] Continuar el registro de decisiones desde **D7** en §V.1, con motivo y resultado intermedio (cifras antes y después).
-- [x] Trabajar siempre sobre `df` y no modificar `df_raw`.
-- [x] Numerar tablas y figuras por sección (Tabla 4.x, Figura 6.x…) y citarlas en el informe.
-- [ ] El informe tiene un máximo de **3 páginas carta** y usa la plantilla institucional (`docs/f1_s01_evaluacion_entregable.docx`).
-  - Página 1: portada con el índice.
-  - Página 2: los apartados II–III ocupan ~¾.
-  - Para IV–IX queda ~1,2 páginas. Escribir de forma sintética.
+- No hay valores fuera de dominio ni contradicciones entre columnas redundantes.
+- Los problemas son de completitud. `deck` tiene 77,2 % de faltantes y `age`, 19,9 %. En ambos casos los faltantes dependen de la clase.
+- `who` asigna como adultos a los 177 pasajeros sin edad.
+- Hay 107 filas repetidas que no se pueden verificar sin un identificador. Eliminarlas elevaría la supervivencia observada de 38,38 % a 41,20 %, así que se conservan.
 
-## Pendientes conocidos
+**P2 — Distribuciones.**
 
-- Abrir el DOCX en Word y confirmar que sigue en **3 páginas** (se verificó con LibreOffice; la paginación puede variar).
-- Exportar el PDF y nombrar los archivos finales `mcdi503_f1_sumativo_grupo10.pdf` y `mcdi503_f1_sumativo_grupo10.ipynb`.
-- Subir ambos archivos a Canvas (un intento) y confirmar que quedaron registrados.
+- La edad tiene mediana de 28 años (n = 714) y es casi simétrica: asimetría de 0,39.
+- La tarifa tiene mediana de 14,45 libras frente a una media de 32,20, con fuerte asimetría (4,79). Esa asimetría se explica en buena parte por la mezcla de clases: las medianas son 60,29, 14,25 y 8,05 libras de 1.ª a 3.ª clase.
 
-## Traspaso Bloque 2 → Bloque 3
+**P3 — Supervivencia.**
 
-- Notebook con secciones IV–VI, tablas numeradas, tres figuras nuevas, respuestas P1–P3 y decisiones D7–D11.
-- Aporte de Sebastián para IV, V y VIII y referencia oficial en APA 7, integrados en el DOCX institucional; el borrador se revisó visualmente y tiene tres páginas.
-- Carga local con SHA-256, sin sobrescribir la fuente. Se mantiene `df_raw`; `df` conserva 891 filas, retira tres columnas redundantes y agrega `fare_log1p` (13 columnas finales).
-- P2 edad: 714 válidos y 177 excluidos solo de ese cálculo. P3: 891 pasajeros, 342 sobrevivientes, sin exclusiones por edad.
-- Yerko debe completar VII–VIII del notebook, integrar el informe y realizar la verificación final desde un kernel limpio.
+- Sobrevive el 74,20 % de las mujeres y el 18,89 % de los hombres.
+- Por clase, sobrevive el 62,96 % en 1.ª, el 47,28 % en 2.ª y el 24,24 % en 3.ª.
+- La ventaja femenina se mantiene en todas las clases, pero su tamaño varía: 59,92 puntos en 1.ª clase, 76,36 en 2.ª y 36,46 en 3.ª.
+- El orden entre grupos se mantiene aunque se excluyan las filas repetidas.
 
-Validación del bloque 2: ejecución completa desde un kernel nuevo sin errores (22 celdas de código); se verificaron huella, dimensiones, faltantes, denominadores y conservación de los valores originales.
+Son **asociaciones descriptivas** de esta muestra. No identifican efectos causales ni se generalizan sin cautela al total del pasaje.
 
-Integración del informe: apartados IV, V y VIII y referencia oficial incorporados al DOCX. Actualizadas las descripciones de carga local y D5/D7. Pendientes de Yerko: VI, VII, cierre bibliográfico y comprobación de extensión después de sus aportes.
+## Decisiones exploratorias
 
-## Bloque 3 — Verificación e integración (Yerko)
+| Id | Decisión | Efecto verificado |
+|---|---|---|
+| D1–D3 | Usar `titanic`; cargar una copia congelada verificada con SHA-256; conservar `df_raw` intacto | Entrada idéntica en cada ejecución |
+| D4 | Conservar las 107 filas repetidas | Se evita un sesgo de +2,82 pp en la supervivencia |
+| D5, D7 | Retirar `class`, `alive` y `embark_town`, que son 100 % redundantes | 15 → 12 columnas |
+| D6, D8 | No imputar la edad; excluirla solo de sus propios cálculos | P2 con n = 714; P3 con los 891 pasajeros |
+| D9 | Conservar ceros y extremos de tarifa; reportar mediana y RIC; agregar `log1p(fare)` | Asimetría 4,79 → 0,39 |
+| D10 | No usar `deck` ni `who` como sustitutos de la edad | Faltantes diagnosticados por clase |
+| D11 | Calcular tasas con denominadores explícitos | Tres agrupaciones de 891 pasajeros y 342 sobrevivientes |
 
-- Reproducción desde un kernel limpio con `uv.lock`: sin errores y con las mismas salidas del Bloque 2 (solo cambian sistema y hora en la Tabla 3.1).
-- Corregida la tabla de decisiones de §V.1: una línea en blanco separaba D7–D11 del encabezado.
-- Notebook: §VII (supuestos S1–S4, Tabla 7.1 con limitaciones L1–L6 calculadas desde `df_raw`, pendientes para fases siguientes) y §VIII (síntesis, hallazgos, Tabla 8.1 de comprobación final que detiene la ejecución si algo no coincide, continuidad desde D12). 24 celdas de código.
-- Informe: apartados VI y VII redactados; bibliografía completa en APA 7 con fuente docente (Paraíso, 2026), técnica (pandas, seaborn) y complementaria (Rule et al., 2019). Se retiró la cita de pandas en Zenodo para respetar el límite de 3 páginas.
+El registro completo, con el motivo y la sección de cada decisión, está en §V.1 del notebook.
+
+## Limitaciones
+
+- La edad describe solo a 714 pasajeros, con menos presencia relativa de 3.ª clase. Por eso la edad descrita tiende a ser algo mayor que la de todos los pasajeros.
+- La cubierta no permite comparar la supervivencia entre cubiertas.
+- La unicidad de los pasajeros no se puede verificar sin un identificador.
+- P3 no controla variables confusoras, y la interacción entre sexo y clase no se evalúa formalmente.
+
+Las fases siguientes abordarán el tratamiento de la edad, la verificación de la unicidad con la versión de Kaggle (que incluye nombre, ticket y `PassengerId`), las variables familiares y de embarque, y la evaluación formal de la interacción entre sexo y clase (§VII.3).
+
+## Stack
+
+Python 3.14 · pandas · NumPy · Matplotlib · seaborn · missingno · Jupyter · uv
+
+## Referencias
+
+- Bilogur, A. (2018). Missingno: a missing data visualization suite. *Journal of Open Source Software, 3*(22), 547. <https://doi.org/10.21105/joss.00547>
+- Kaggle. (s. f.). *Titanic - Machine Learning from Disaster*. <https://www.kaggle.com/competitions/titanic>
+- Paraíso, S. (2026). *Resumen aplicado del libro: EDA mínimo viable* [Apunte]. Universidad Andrés Bello.
+- Rule, A., Birmingham, A., Zuniga, C., Altintas, I., Huang, S.-C., Knight, R., Moshiri, N., Nguyen, M. H., Rosenthal, S. B., Pérez, F., & Rose, P. W. (2019). Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks. *PLOS Computational Biology, 15*(7), e1007007. <https://doi.org/10.1371/journal.pcbi.1007007>
+- The pandas development team. (s. f.). *pandas.DataFrame.groupby*. <https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html>
+- Waskom, M. L. (2021). seaborn: Statistical data visualization. *Journal of Open Source Software, 6*(60), 3021. <https://doi.org/10.21105/joss.03021>

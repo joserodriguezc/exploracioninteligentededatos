@@ -13,7 +13,7 @@ sumativa1/
 │   └── mcdi503_f1_sumativo_grupo10.ipynb    # notebook entregable (secciones I–VIII)
 ├── informe/
 │   └── mcdi503_f1_sumativo_grupo10_borrador.docx   # borrador del PDF (apartados I–IX)
-├── data/raw/titanic_seaborn.csv             # copia congelada de la fuente (la genera el notebook)
+├── data/raw/titanic_seaborn.csv             # copia congelada de la fuente (si falta, el notebook la descarga y verifica)
 └── docs/                                    # instrucciones y planificación de la evaluación
 ```
 
@@ -28,7 +28,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace sumativa1/notebooks/m
 
 También se puede abrir en Jupyter o VS Code con el kernel de `.venv` y usar *Restart & Run All*.
 
-- La ejecución lee `data/raw/titanic_seaborn.csv`, la copia congelada incluida en el repositorio; no requiere internet una vez instalado el entorno.
+- La ejecución lee `data/raw/titanic_seaborn.csv`, la copia congelada incluida en el repositorio; no requiere internet una vez instalado el entorno. Si la copia no está (por ejemplo, al ejecutar solo el `.ipynb`), el notebook descarga los bytes originales de seaborn-data y los guarda solo si la huella coincide.
 - El notebook verifica la huella SHA-256 de la fuente (`81787d32…`) y las dimensiones (891 × 15). Si la copia local cambia, se detiene antes de cargar los datos.
 
 ## Estado por bloque

@@ -129,5 +129,5 @@ Python 3.14 · pandas · NumPy · Matplotlib · seaborn · missingno · Jupyter 
 - Kaggle. (s. f.). *Titanic - Machine Learning from Disaster*. <https://www.kaggle.com/competitions/titanic>
 - Paraíso, S. (2026). *Resumen aplicado del libro: EDA mínimo viable* [Apunte]. Universidad Andrés Bello.
 - Rule, A., Birmingham, A., Zuniga, C., Altintas, I., Huang, S.-C., Knight, R., Moshiri, N., Nguyen, M. H., Rosenthal, S. B., Pérez, F., & Rose, P. W. (2019). Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks. *PLOS Computational Biology, 15*(7), e1007007. <https://doi.org/10.1371/journal.pcbi.1007007>
-- The pandas development team. (s. f.). *pandas.DataFrame.groupby*. <https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html>
+- The pandas development team. (2026). *pandas-dev/pandas: Pandas* (Versión 3.1.1) [Software]. Zenodo. <https://doi.org/10.5281/zenodo.23955360>
 - Waskom, M. L. (2021). seaborn: Statistical data visualization. *Journal of Open Source Software, 6*(60), 3021. <https://doi.org/10.21105/joss.03021>

@@ -1,0 +1,6 @@
+,cumple
+class coincide con pclass,True
+alive coincide con survived,True
+embark_town coincide con embarked,True
+adult_male coincide con who,True
+alone coincide con familiares,True

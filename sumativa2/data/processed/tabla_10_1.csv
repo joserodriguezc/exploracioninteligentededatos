@@ -1,0 +1,10 @@
+,id,limitación,evidencia,consecuencia,referencia
+0,L1,Cubierta incompleta,688 NA,No se estiman tasas por cubierta,P1; 4.1–4.2
+1,L2,Edad incompleta,177 NA y disponibilidad desigual por clase,P2/P5 describen casos disponibles; sesgo no cuantificado,4.2; 8.2; 8.4–8.5
+2,L3,who y adult_male derivados,Sin edad aparecen categorías adultas,No reconstruir edades ni imputar con esas etiquetas,4.5
+3,L4,Sin identificador personal o familiar,107 coincidencias posteriores,Unicidad e independencia entre familiares no verificables,P3/P4; 9.6
+4,L5,Precisión y significado de edad/tarifa,"Edades fraccionarias, tarifa cero y extremos",No atribuir causas de registro; conservar sensibilidad,P2/P6; 9.3–9.5
+5,L6,Muestra y confusión,No hay control multivariable ni diseño causal,No generalizar ni atribuir efectos causales,P3–P5; 8.1–8.7
+6,L7,Integración a nivel de puerto,Tres claves; dos pasajeros sin puerto,"Contexto determinista del puerto, no información independiente por persona",5.3–5.5; 8.6
+7,L8,Grupos pequeños y agrupaciones,Tamaños familiares extremos poco frecuentes,Tasas inestables; cortes pueden cambiar la lectura,P4; 8.1d–e; 8.3
+8,L9,Regla de outliers dependiente del grupo,Límites globales y por clase diferentes,Señalamiento no certifica error ni exactitud,P6; 9.1 y 9.5

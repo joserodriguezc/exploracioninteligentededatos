@@ -1,0 +1,16 @@
+,variable,regla,válidos revisados,fuera de dominio
+0,survived,categorías admitidas,891,0
+1,pclass,categorías admitidas,891,0
+2,sex,categorías admitidas,891,0
+3,embarked,categorías admitidas,889,0
+4,deck,categorías admitidas,203,0
+5,who,categorías admitidas,891,0
+6,alive,categorías admitidas,891,0
+7,class,categorías admitidas,891,0
+8,embark_town,categorías admitidas,889,0
+9,adult_male,categorías admitidas,891,0
+10,alone,categorías admitidas,891,0
+11,age,"finito, no negativo, <=100",714,0
+12,fare,"finito, no negativo",891,0
+13,sibsp,"finito, no negativo, entero",891,0
+14,parch,"finito, no negativo, entero",891,0

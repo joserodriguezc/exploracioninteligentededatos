@@ -1,0 +1,7 @@
+,caso,registros,clasificación,tratamiento
+0,Tarifa cero,15,No verificable como error,No se infiere cortesía ni forma de pago
+1,Tarifa >500,3,"Extremo plausible, exactitud no verificada",Conservar y evaluar sensibilidad
+2,Edad <1,7,Fracción de año plausible,No redondear automáticamente
+3,"Edad >=1 terminada en 0,5",18,Precisión limitada,El registro no permite verificar edad exacta
+4,Tamaño familiar >=5,62,Conteo grande plausible,"Revisar grupos pequeños, no eliminar"
+5,Fuera de dominios revisados,0,Error detectable por estas reglas,Ningún caso exige corrección por estas reglas

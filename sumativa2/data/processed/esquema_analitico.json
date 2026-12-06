@@ -1,0 +1,144 @@
+{
+  "registro_fila": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "survived": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "pclass": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "sex": {
+    "dtype": "string",
+    "categorias": null,
+    "ordenada": null
+  },
+  "age": {
+    "dtype": "float64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "sibsp": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "parch": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "fare": {
+    "dtype": "float64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "embarked": {
+    "dtype": "string",
+    "categorias": null,
+    "ordenada": null
+  },
+  "who": {
+    "dtype": "str",
+    "categorias": null,
+    "ordenada": null
+  },
+  "adult_male": {
+    "dtype": "bool",
+    "categorias": null,
+    "ordenada": null
+  },
+  "deck": {
+    "dtype": "category",
+    "categorias": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "ordenada": true
+  },
+  "alone": {
+    "dtype": "bool",
+    "categorias": null,
+    "ordenada": null
+  },
+  "age_missing": {
+    "dtype": "bool",
+    "categorias": null,
+    "ordenada": null
+  },
+  "deck_missing": {
+    "dtype": "bool",
+    "categorias": null,
+    "ordenada": null
+  },
+  "embarked_missing": {
+    "dtype": "bool",
+    "categorias": null,
+    "ordenada": null
+  },
+  "puerto_fuente": {
+    "dtype": "str",
+    "categorias": null,
+    "ordenada": null
+  },
+  "orden_escala": {
+    "dtype": "Int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "fecha_salida": {
+    "dtype": "datetime64[us]",
+    "categorias": null,
+    "ordenada": null
+  },
+  "estado_enlace": {
+    "dtype": "category",
+    "categorias": [
+      "left_only",
+      "right_only",
+      "both"
+    ],
+    "ordenada": false
+  },
+  "family_size": {
+    "dtype": "int64",
+    "categorias": null,
+    "ordenada": null
+  },
+  "family_group": {
+    "dtype": "category",
+    "categorias": [
+      "Solo (1)",
+      "2–4",
+      "5 o más"
+    ],
+    "ordenada": true
+  },
+  "age_group": {
+    "dtype": "category",
+    "categorias": [
+      "0–11",
+      "12–17",
+      "18–39",
+      "40–59",
+      "60 o más"
+    ],
+    "ordenada": true
+  },
+  "fare_log1p": {
+    "dtype": "float64",
+    "categorias": null,
+    "ordenada": null
+  }
+}

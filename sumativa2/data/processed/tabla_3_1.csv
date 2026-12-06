@@ -1,0 +1,16 @@
+,variable,tipo,válidos,valores distintos,significado,rol
+0,survived,int64,891,2,"Sobrevivió (0 = no, 1 = sí)",Objetivo
+1,pclass,int64,891,3,"Clase del pasaje (1, 2, 3)",Explicativa
+2,sex,str,891,2,Sexo del pasajero,Explicativa
+3,age,float64,714,88,Edad en años,Explicativa
+4,sibsp,int64,891,7,N.º de hermanos/cónyuges a bordo,Explicativa
+5,parch,int64,891,7,N.º de padres/hijos a bordo,Explicativa
+6,fare,float64,891,248,Tarifa pagada (libras esterlinas),Explicativa
+7,embarked,str,889,3,"Puerto de embarque (C, Q, S)",Explicativa
+8,class,category,891,3,Clase del pasaje en texto,Redundante con pclass
+9,who,str,891,3,Categoría: man / woman / child,Derivada de sex y age
+10,adult_male,bool,891,2,Hombre adulto (bool),Derivada de who
+11,deck,category,203,7,Cubierta del camarote (A–G),Explicativa
+12,embark_town,str,889,3,Ciudad de embarque,Redundante con embarked
+13,alive,str,891,2,Sobrevivió (no / yes),Redundante con survived
+14,alone,bool,891,2,Viaja solo (sibsp + parch = 0),Derivada de sibsp y parch

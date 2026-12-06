@@ -1,0 +1,11 @@
+,id,decisión,motivo,evidencia
+0,D12,Normalizar claves y tipos,Evitar diferencias de formato en el cruce,5.1
+1,D13,"Conservar NA, añadir indicadores y auditar filas",No perder casos útiles ni atribuir identidades,5.2
+2,D14,Cruzar catálogo histórico con left merge many_to_one,Añadir contexto con cardinalidad controlada,5.3–5.5
+3,D15,Crear tamaño familiar y grupos por tamaño,Extender P4 sin optimizar cortes por resultado,6.2; 8.1
+4,D16,Crear intervalos de edad sin imputación,Comparación descriptiva y explícita de faltantes,6.2; 8.1
+5,D17,Conservar tarifa y agregar log1p,Explorar la cola sin borrar extremos,7.1; Figura 7.1
+6,D18,Exportar datos y diccionario,Trazabilidad de la versión preparada,6.1–6.3
+7,D19,"Informar denominadores, Spearman y V de Cramér",Asociaciones descriptivas con medidas pertinentes,8.1–8.5
+8,D20,Tukey y sensibilidad sin cambiar la base,Separar atípicos de errores comprobados,9.1–9.4
+9,D21,Validar cierre desde kernel limpio,Detectar cambios de fuente o inconsistencias,11.1

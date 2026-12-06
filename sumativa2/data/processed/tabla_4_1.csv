@@ -1,0 +1,16 @@
+,válidos,faltantes,faltantes_pct
+survived,891,0,0.0
+pclass,891,0,0.0
+sex,891,0,0.0
+age,714,177,19.865319865319865
+sibsp,891,0,0.0
+parch,891,0,0.0
+fare,891,0,0.0
+embarked,889,2,0.22446689113355783
+class,891,0,0.0
+who,891,0,0.0
+adult_male,891,0,0.0
+deck,203,688,77.21661054994388
+embark_town,889,2,0.22446689113355783
+alive,891,0,0.0
+alone,891,0,0.0

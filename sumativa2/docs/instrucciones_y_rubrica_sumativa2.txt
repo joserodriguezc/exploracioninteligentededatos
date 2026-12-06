@@ -1,0 +1,373 @@
+
+Semana 02. Sumativa 2: Avance proyecto Fase 2 y Fase 3
+
+    Fecha de entrega Domingo a las 23:59 Puntos 90 Entregando un cuadro de entrada de texto o una carga de archivo Intentos 0 Intentos permitidos 1 Disponible 23 de nov en 0:00 - 6 de dic en 23:59
+
+Banner de Evaluaciones
+Objetivo de la Actividad
+
+A continuación, realizará la Evaluación Sumativa 2. Esta actividad tiene como objetivo aplicar los conceptos aprendidos en la semana 2, correspondiente a las Fases 2 y 3, para que demuestre su habilidad en la preparación analítica del dataset y el desarrollo de un análisis exploratorio inicial consistente, trazable y defendible. Lea atentamente las instrucciones antes de comenzar.
+
+Instrucciones generales
+
+    Lean con atención los recursos pedagógicos dispuestos en la plataforma, el documento de entregable, estas instrucciones y la rúbrica sumativa asociada a la actividad. Estos materiales servirán de base para elaborar la entrega integrada de las fases 2 y 3.
+    Esta evaluación corresponde al avance sumativo del proyecto y tiene por propósito evidenciar que el equipo ha sido capaz de preparar analíticamente el dataset y desarrollar sobre él un análisis exploratorio inicial consistente, trazable y defendible.
+    A diferencia del avance formativo, en esta etapa ya se espera un trabajo implementado. Esto implica que el equipo debe presentar evidencia real del diagnóstico de calidad, de la limpieza y preparación del conjunto de datos, de las transformaciones aplicadas y del análisis univariado y bivariado desarrollado sobre el dataset trabajado.
+    La entrega debe mostrar coherencia entre:
+     a. El problema o foco de análisis.
+     b. El dataset seleccionado.
+     c. Las decisiones técnicas adoptadas.
+     d. La evidencia documentada en el notebook.
+     e. La síntesis analítica comunicada en el PDF.
+    Producto esperado para esta fase. La entrega sumativa debe incluir dos productos complementarios:
+     a. Informe breve en formato PDF, que sintetiza el trabajo realizado y comunica los principales resultados del avance.
+     b. Jupyter Notebook ejecutado, que documenta de forma reproducible el proceso técnico desarrollado.
+    El trabajo se realiza en equipos de 3 a 4 integrantes, corresponde a una evaluación sumativa, se evalúa mediante rúbrica y representa el 40% de la calificación final de la asignatura. La retroalimentación se realizará mediante rúbrica y comentarios específicos en el notebook y/o en el informe.
+
+Enunciado
+
+Selección del dataset
+
+Para el desarrollo de las actividades del curso, los equipos deberán trabajar con uno de los datasets propuestos por la asignatura. Con el fin de favorecer la comparabilidad entre entregas y asegurar que todos los equipos puedan evidenciar los desempeños esperados, se recomienda priorizar el dataset titanic, ya que presenta mayor riqueza analítica para abordar diagnóstico de calidad, valores faltantes, transformación de variables, análisis univariado y bivariado y, cuando corresponda, ejercicios de integración a partir de tablas derivadas.
+
+Como alternativas, podrán utilizarse mpg o penguins, considerando que su alcance para algunos componentes técnicos de la fase puede ser más acotado. En todos los casos, el equipo deberá justificar brevemente la pertinencia del dataset seleccionado en relación con los objetivos del avance.
+
+Orientación para la elección
+
+    titanic: opción más completa y recomendada para cubrir la totalidad del recorrido técnico de las fases
+    mpg: opción de complejidad intermedia
+    penguins: opción de alcance más acotado, adecuada para un recorrido exploratorio más focalizado
+
+Nota: la rúbrica evaluará el logro de los criterios definidos para cada fase, por lo que se recomienda seleccionar el dataset que mejor permita evidenciarlos de forma completa.
+
+Enunciado del ejercicio
+
+A partir de uno de los datasets propuestos por la asignatura —preferentemente titanic, o alternativamente mpg o penguins—, el equipo debe consolidar un avance técnico integrado que evidencie la preparación analítica del dataset y el desarrollo de un análisis exploratorio inicial defendible. El trabajo debe comenzar con el diagnóstico del estado de calidad de los datos, continuar con la limpieza, integración y transformación de variables, y culminar con un análisis univariado y bivariado que permita identificar patrones, relaciones y anomalías relevantes para la comprensión del problema. En caso de trabajar con un dataset cuyo alcance para integración sea más acotado, el equipo deberá justificar esta condición y centrar el avance en el diagnóstico de calidad, la limpieza, las transformaciones y el análisis exploratorio inicial. El avance debe documentarse de forma reproducible en Jupyter Notebook y sintetizarse en un informe breve en PDF, manteniendo coherencia entre decisiones técnicas, evidencias analíticas y hallazgos comunicados.
+
+Instrucciones específicas
+
+    La evaluación sumativa de las fases 2 y 3 se compone de dos productos complementarios: un informe breve en PDF y un Jupyter Notebook ejecutado. Ambos deben corresponder al mismo trabajo y mantener coherencia entre sí. El Notebook constituye la evidencia técnica principal del proceso realizado, ya que en él debe quedar documentado el diagnóstico de calidad de los datos, la limpieza, la integración cuando corresponda, las transformaciones aplicadas y el análisis exploratorio inicial. El PDF, en cambio, cumple una función de síntesis técnica y comunicativa: debe resumir de forma clara las decisiones adoptadas, el trabajo realizado y los principales hallazgos obtenidos. Ambos productos deben entregarse conjuntamente a través de Canvas.
+    La estructura del PDF complementario debe presentar los siguientes elementos:
+
+I. Título del avance y foco del proyecto. Debe identificar el trabajo del equipo y dejar visible el problema o foco de análisis abordado en esta entrega.
+
+Qué debe incluir:
+
+    título claro y breve
+    referencia al problema o foco del proyecto
+    coherencia con el dataset seleccionado
+
+II. Contexto del proyecto y descripción del conjunto de datos. Debe situar brevemente el caso de análisis y caracterizar el dataset trabajado como base del avance.
+
+Qué debe incluir:
+
+    breve contextualización del problema
+    fuente del dataset
+    unidad de análisis
+    estructura general del conjunto de datos
+    variables relevantes para el trabajo realizado
+
+III. Diagnóstico de calidad de datos realizado. Debe sintetizar los principales problemas de calidad identificados y su relevancia para el análisis posterior.
+
+Qué debe incluir:
+
+    principales valores faltantes, duplicados o inconsistencias detectadas
+    mención de variables o campos críticos
+    breve valoración de su impacto sobre la preparación y el análisis
+
+IV. Limpieza, validación e integración de datos. Debe resumir las decisiones adoptadas para tratar los problemas detectados y, cuando corresponda, explicar cómo se abordó la integración entre fuentes o tablas. Qué debe incluir:
+
+    criterios aplicados para limpiar o validar los datos
+    decisiones relevantes sobre conservación, corrección, exclusión o marcado de casos
+    integración realizada o justificación de su no aplicabilidad
+
+V. Transformaciones aplicadas y preparación analítica del dataset. Debe presentar las transformaciones implementadas para dejar el dataset en condiciones de ser explorado.
+
+Qué debe incluir:
+
+    recodificaciones, ajustes de formato o agrupaciones relevantes
+    tratamiento básico de variables o categorías
+    breve justificación del sentido analítico de estas transformaciones
+
+VI. Análisis univariado y bivariado desarrollado. Debe comunicar de forma breve qué exploraciones se realizaron y qué tipo de evidencia se obtuvo.
+
+Qué debe incluir:
+
+    variables o relaciones analizadas
+    medidas descriptivas o visualizaciones utilizadas
+    lectura general de los resultados más relevantes
+
+VII. Patrones, anomalías y hallazgos iniciales. Debe presentar los principales hallazgos obtenidos a partir del análisis exploratorio, con una redacción prudente y técnicamente clara.
+
+Qué debe incluir:
+
+    patrones o relaciones relevantes
+    anomalías u outliers identificados
+    distinción, cuando corresponda, entre error de dato y comportamiento significativo
+    hallazgos iniciales defendibles
+
+VIII. Decisiones metodológicas, supuestos y limitaciones del avance. Debe hacer visible el razonamiento del equipo sobre el alcance del trabajo realizado y sus límites.
+
+Qué debe incluir:
+
+    decisiones metodológicas relevantes
+    supuestos asumidos durante la preparación o el análisis
+    limitaciones del dataset o del avance
+    advertencias que condicionan la interpretación de los hallazgos
+
+IX. Bibliografía. Debe incluir las fuentes utilizadas para fundamentar el trabajo.
+
+Qué debe incluir:
+
+    bibliografía del curso, si fue utilizada
+    documentación técnica o metodológica pertinente
+    referencias presentadas con formato académico coherente
+
+3. El Jupyter Notebook ejecutado (.ipynb) debe documentar el proceso técnico realizado y funcionar como evidencia reproducible del avance. Debe estar ejecutado de principio a fin e integrar código y celdas narrativas de forma que se pueda seguir con claridad la secuencia del trabajo
+
+La estructura del notebook debe presentar los siguientes elementos:
+
+I. Encabezado e identificación del notebook. Debe presentar la identificación básica del trabajo y el propósito general del Notebook.
+
+Qué debe incluir:
+
+    título del trabajo
+    integrantes
+    dataset seleccionado
+    propósito general del Notebook
+
+II. Carga del dataset y descripción inicial. Debe mostrar la preparación del entorno de trabajo y la carga del dataset.
+
+Qué debe incluir:
+
+    importación de librerías
+    carga del dataset
+    revisión inicial de filas, columnas o estructura general
+
+III. Revisión del contenido del dataset. Debe documentar una inspección inicial del contenido del conjunto de datos.
+
+Qué debe incluir:
+
+    tipos de variables
+    nombres de campos
+    observaciones generales sobre la estructura del dataset
+
+IV. Diagnóstico de calidad de datos. Debe mostrar evidencia técnica de los problemas detectados en el conjunto de datos.
+
+Qué debe incluir:
+
+    revisión de valores faltantes
+    revisión de duplicados, inconsistencias o categorías problemáticas
+    identificación de campos relevantes para la preparación posterior
+
+V. Limpieza, validación e integración. Debe documentar las decisiones efectivamente aplicadas sobre el dataset.
+
+Qué debe incluir:
+
+    acciones de limpieza o validación implementadas
+    criterios utilizados para tratar problemas detectados
+    integración de datos o revisión de claves, cuando corresponda
+
+VI. Transformaciones aplicadas y preparación del dataset. Debe dejar evidencia de las transformaciones realizadas antes del análisis exploratorio.
+
+Qué debe incluir:
+
+    transformaciones de variables
+    ajustes de formatos o categorías
+    preparación final del dataset para el análisis
+
+VII. Análisis univariado. Debe desarrollar la exploración de variables relevantes mediante medidas descriptivas y visualizaciones adecuadas.
+
+Qué debe incluir:
+
+    análisis de variables prioritarias
+    medidas descriptivas básicas o robustas
+    gráficos pertinentes para la lectura de distribuciones
+
+VIII. Análisis bivariado. Debe desarrollar la exploración de relaciones relevantes para el problema del proyecto.
+
+Qué debe incluir:
+
+    comparaciones entre grupos o relaciones entre variables
+    visualizaciones apropiadas
+    lecturas prudentes de asociación o diferencia
+
+IX. Patrones, anomalías y hallazgos iniciales. Debe registrar los hallazgos más importantes surgidos del análisis exploratorio.
+
+Qué debe incluir:
+
+    patrones observados
+    anomalías o outliers relevantes
+    primeras interpretaciones justificadas
+
+X. Supuestos, límites y cierre del avance. Debe cerrar el Notebook con una breve síntesis del trabajo realizado.
+
+Qué debe incluir:
+
+    resumen del estado final del avance
+    límites detectados
+    observaciones finales sobre el análisis realizado
+
+XI. Cierre del avance
+
+Este apartado debe sintetizar el trabajo realizado y dejar trazada la continuidad del proyecto.
+
+Debe incluir:
+
+    Síntesis breve del trabajo realizado.
+    Principales hallazgos de la fase.
+    Proyección o continuidad esperada para las siguientes etapas del proyecto.
+
+El PDF complementario debe ser breve y selectivo (extensión máxima de 5 páginas) y funcionar como síntesis técnica del avance. El notebook debe entregarse en formato .ipynb, ejecutado y coherente con el contenido descrito en el PDF. Ambos componentes deben mantener correspondencia entre sí y ser consistentes con los indicadores evaluados en las Fases 2 y 3.
+
+Ambos productos deben ser coherentes entre sí y corresponder al mismo proceso de trabajo. El Notebook debe permitir reconocer el flujo técnico desarrollado, mientras que el PDF debe sintetizar ese trabajo sin repetirlo íntegramente. La evaluación considerará especialmente la claridad del diagnóstico, la pertinencia de las decisiones técnicas, la trazabilidad del proceso y la calidad del análisis exploratorio inicial desarrollado.
+
+Aspectos formales
+
+    La entrega sumativa de las fases 2 y 3 se compone de dos archivos complementarios: un informe breve en PDF en formato institucional y un Jupyter Notebook ejecutado. Ambos deben corresponder al mismo trabajo y presentarse de forma coherente entre sí.
+    El informe en PDF cumple una función de síntesis técnica y comunicativa del avance realizado, por lo que su redacción debe ser breve, clara y ordenada. Como orientación general, puede mantenerse una extensión máxima de 5 páginas tamaño carta, incluyendo portada y bibliografía, salvo que la plantilla institucional de la asignatura indique otra extensión.
+    El Jupyter Notebook constituye la evidencia técnica principal de la evaluación, por lo que debe estar ejecutado de principio a fin e integrar celdas de código y celdas narrativas de manera clara, permitiendo reconocer la secuencia entre diagnóstico de calidad, limpieza, integración cuando corresponda, transformaciones aplicadas y análisis exploratorio inicial.
+    Esta entrega es de carácter grupal y debe ser elaborada de manera colaborativa por los integrantes del equipo. Tanto el PDF como el Notebook deben reflejar un trabajo coherente y articulado, correspondiente al mismo avance de proyecto.
+    El PDF y el Notebook no deben entenderse como productos independientes, sino como dos expresiones del mismo trabajo. El PDF debe sintetizar de forma clara las decisiones técnicas, el proceso realizado y los principales hallazgos, mientras que el Notebook debe contener la evidencia que sustenta dicha síntesis.
+    Los archivos deben presentarse con nombres identificables y cargarse en el espacio de entrega correspondiente. Como convención sugerida, puede utilizarse mcdi503_f23_sumativo_grupox.pdf para el informe y mcdi503_f23_sumativo_grupox.ipynb para el Notebook, evitando el uso de tildes, caracteres especiales o la letra “ñ”.
+    La presentación escrita del informe debe ajustarse a normas de redacción académica, utilizando lenguaje técnico claro, coherente y preciso, con ortografía y puntuación correctas, y referencias bibliográficas presentadas en formato APA 7.ª edición. Se recomienda utilizar tipografía Arial o Calibri tamaño 11, interlineado 1,15 y márgenes estándar.
+    La entrega debe corresponder al trabajo desarrollado por el equipo y respetar las normas académicas vigentes de la asignatura e institución. En caso de detectarse plagio total o parcial, el trabajo será calificado con nota mínima y se aplicará la normativa institucional correspondiente.
+    Ambos archivos deben ser enviados por un integrante del equipo a través del buzón de entrega habilitado en plataforma Canvas, dentro del plazo establecido para la actividad.
+
+Para realizar la entrega:
+
+a) Ingresar a la sección Entrega de actividad en Canvas.
+b) Seleccionar la opción “Examinar mi equipo”.
+c) Adjuntar los archivos correspondientes: informe en PDF y Jupyter Notebook ejecutado (.ipynb).
+
+10. La entrega deberá realizarse durante la semana en curso, respetando el plazo        establecido para la actividad en plataforma Canvas
+
+CARACTERÍSTICAS DE LA ACTIVIDAD:
+
+Resultado de aprendizaje:
+ RA2. Aplicar técnicas de limpieza, integración y transformación de datos para garantizar su calidad y consistencia en procesos de análisis.
+ RA3. Analizar patrones, relaciones y anomalías en datos univariados y bivariados mediante métodos estadísticos y visuales, identificando estructuras relevantes para su interpretación.
+
+Indicadores de desempeño:
+ ID2.1 – Identifican problemas de calidad de datos detectando valores faltantes, duplicados e inconsistencias en los conjuntos de datos utilizados.
+ ID2.2 – Aplican técnicas de limpieza de datos tratando valores faltantes, duplicados e inconsistencias de forma coherente con las características del conjunto de datos.
+ ID2.3 – Integran datos provenientes de múltiples fuentes, incluyendo fuentes web, asegurando coherencia estructural y semántica entre las variables utilizadas.
+ ID2.4 – Aplican transformaciones básicas de variables generando versiones consistentes y adecuadas de los datos.
+ ID3.1 – Examinan distribuciones univariadas utilizando estadísticas descriptivas y visualizaciones adecuadas para caracterizar la forma y variabilidad de las variables.
+ ID3.2 – Examinan relaciones bivariadas explorando asociaciones entre pares de variables mediante visualizaciones y medidas estadísticas básicas.
+ ID3.3 – Identifican patrones y estructuras relevantes en los datos a partir del análisis univariado y bivariado realizado.
+ ID3.4 – Identifican anomalías y valores atípicos distinguiendo entre errores de datos y comportamientos relevantes considerando el conjunto analizado.
+
+Disponibilidad: semana 2
+Número de intentos: un intento
+Duración: semana 2
+Tipo: sumativa
+Ponderación: 40%
+Instrumento: rúbrica
+Desarrollo: grupal (3 a 4 integrantes).
+Procedimiento: avance de proyecto integrado de las fases 2 y 3 – preparación de datos y análisis exploratorio aplicado.
+Agente: heteroevaluación.
+Retroalimentación: mediante rúbrica y comentarios específicos en el notebook y/o en el informe.
+
+ 
+
+Visualice y descargue las instrucciones y la rúbrica de evaluaciónDownload Visualice y descargue las instrucciones y la rúbrica de evaluación
+
+Descargue el formato de entregableDownload Descargue el formato de entregable 
+
+ 
+
+Volver@3x (1).png
+Rúbrica
+MCDI503_f2f3_rúbrica_evaluación_sumativa
+MCDI503_f2f3_rúbrica_evaluación_sumativa
+Criterios 	Calificaciones 	Pts
+Este criterio depende de una competencia de aprendizaje Diagnóstico de calidad de datos
+	
+9 pts Excelente Identifica y documenta de forma clara valores faltantes, duplicados, inconsistencias y otros problemas relevantes, priorizándolos según su impacto analítico.
+6 pts Bueno Identifica los principales problemas de calidad, aunque la priorización o la evidencia del diagnóstico podría desarrollarse mejor.
+3 pts Insuficiente Detecta algunos problemas de calidad, pero el diagnóstico es parcial, poco sistemático o insuficientemente justificado.
+0 pts Deficiente/No cumple No presenta un diagnóstico claro del estado de calidad de los datos ni evidencia suficiente de revisión.
+	
+9 pts
+Este criterio depende de una competencia de aprendizaje Limpieza de datos y justificación de decisiones
+	
+12 pts Excelente Aplica técnicas de limpieza coherentes con el dataset y justifica con claridad las decisiones tomadas sobre missing, duplicados, inconsistencias y correcciones.
+8 pts Bueno Aplica técnicas de limpieza adecuadas en la mayor parte del trabajo, aunque parte de la justificación resulta breve o incompleta.
+4 pts Insuficiente Aplica algunas acciones de limpieza, pero la justificación es limitada, parcial o poco conectada con el contexto del conjunto de datos.
+0 pts Deficiente/No cumple No evidencia una aplicación coherente de técnicas de limpieza ni justifica adecuadamente las decisiones adoptadas.
+	
+12 pts
+Este criterio depende de una competencia de aprendizaje Integración de fuentes y coherencia estructural/sem ántica
+	
+9 pts Excelente Integra datos de una o más fuentes asegurando coherencia estructural y semántica, y deja evidencia de validación del resultado obtenido.
+6 pts Bueno Integra fuentes de forma razonable, aunque falta explicar con mayor claridad algún criterio de coherencia o validación posterior.
+3 pts Insuficiente La integración aparece parcialmente desarrollada o con escasa justificación sobre claves, estructura o semántica.
+0 pts Deficiente/No cumple No presenta una integración efectiva de fuentes o el resultado carece de coherencia suficiente para sostener el análisis.
+	
+9 pts
+Este criterio depende de una competencia de aprendizaje Transformacion es aplicadas y preparación analítica del dataset
+	
+9 pts Excelente Aplica transformaciones básicas pertinentes y genera una versión consistente del dataset para el análisis, explicando su propósito y efecto.
+6 pts Bueno Aplica transformaciones adecuadas, aunque la explicación del propósito o del efecto de alguna de ellas podría ser más clara.
+3 pts Insuficiente Presenta transformaciones parciales o poco justificadas, o bien no queda claro cómo contribuyen a preparar el dataset.
+0 pts Deficiente/No cumple No evidencia transformaciones pertinentes o el dataset no queda suficientemente preparado para el análisis exploratorio.
+	
+9 pts
+Este criterio depende de una competencia de aprendizaje Análisis univariado
+	
+9 pts Excelente Desarrolla análisis univariado pertinente con estadísticas descriptivas y visualizaciones adecuadas, caracterizando con claridad variables relevantes.
+6 pts Bueno Desarrolla análisis univariado adecuado en las variables principales, aunque alguna lectura descriptiva o visual podría profundizarse.
+3 pts Insuficiente Presenta análisis univariado parcial o poco consistente entre medidas, gráficos e interpretación.
+0 pts Deficiente/No cumple No evidencia un análisis univariado suficiente o las visualizaciones y descripciones no permiten caracterizar las variables.
+	
+9 pts
+Este criterio depende de una competencia de aprendizaje Análisis bivariado
+	
+9 pts Excelente Desarrolla análisis bivariado pertinente mediante visualizaciones y medidas básicas, interpretando asociaciones o diferencias de forma coherente con el proyecto.
+6 pts Bueno Desarrolla análisis bivariado adecuado, aunque alguna relación relevante o su interpretación podría fundamentarse mejor.
+3 pts Insuficiente Presenta análisis bivariado parcial, limitado o débilmente conectado con la pregunta del proyecto.
+0 pts Deficiente/No cumple No evidencia un análisis bivariado suficiente o las relaciones exploradas no quedan justificadas ni interpretadas.
+	
+9 pts
+Este criterio depende de una competencia de aprendizaje Identificación e interpretación de patrones, anomalías y outliers
+	
+6 pts Excelente Identifica patrones y estructuras relevantes, y distingue con criterio entre anomalías, errores de datos y comportamientos significativos.
+4 pts Bueno Identifica patrones o anomalías relevantes, aunque alguna interpretación o justificación podría explicitarse mejor.
+2 pts Insuficiente Menciona algunos patrones o anomalías, pero sin criterio suficientemente claro para distinguir su significado o impacto.
+0 pts Deficiente/No cumple No identifica patrones relevantes ni interpreta adecuadamente anomalías o valores atípicos.
+	
+6 pts
+Este criterio depende de una competencia de aprendizaje Notebook ejecutado, secuencia del análisis, trazabilidad y reproducibilidad
+	
+15 pts Excelente El notebook está ejecutado de principio a fin, integra código y narrativa, muestra una secuencia clara entre diagnóstico, preparación y análisis, y deja evidencia trazable y reproducible.
+10 pts Bueno El notebook está ejecutado y permite seguir el flujo general del trabajo, aunque alguna transición, decisión o evidencia de reproducibilidad podría explicitarse mejor.
+5 pts Insuficiente El notebook está parcialmente ejecutado o presenta conexiones débiles entre secciones, lo que dificulta seguir parte del proceso.
+0 pts Deficiente/No cumple No presenta un notebook ejecutado y coherente o el flujo de trabajo no permite comprender cómo se pasó de los datos a los resultados.
+	
+15 pts
+Este criterio depende de una competencia de aprendizaje Portada, organización del PDF y estructura general de la entrega
+	
+3 pts Excelente La portada incluye los datos solicitados y el PDF presenta secciones claramente identificables y una estructura reconocible.
+2 pts Bueno La portada y la estructura general son adecuadas, aunque falta un dato o una parte menor de la organización resulta poco clara.
+1 pts Insuficiente La portada o la estructura del PDF resultan parciales; falta más de un dato o la organización dificulta seguir el documento.
+0 pts Deficiente/No cumple No presenta portada suficiente o la estructura del PDF no permite reconocer los apartados principales del avance.
+	
+3 pts
+Este criterio depende de una competencia de aprendizaje Contextualización, objetivo y alcance del avance
+	
+6 pts Excelente Presenta con claridad el contexto del proyecto, el propósito del avance, el objetivo exploratorio y el alcance del trabajo realizado.
+4 pts Bueno Presenta contexto y objetivo, pero el alcance o el propósito del avance quedan parcialmente explicitados.
+2 pts Insuficiente Presenta una contextualización general, pero el objetivo o el alcance del avance aparecen incompletos o poco precisos.
+0 pts Deficiente/No cumple No permite identificar con claridad el contexto, el objetivo exploratorio ni el alcance del avance.
+	
+6 pts
+Este criterio depende de una competencia de aprendizaje Síntesis técnica en el PDF con referencias al notebook
+	
+3 pts Excelente El PDF complementario sintetiza con claridad el proceso técnico y los hallazgos más relevantes, remitiendo a secciones del notebook.
+2 pts Bueno El PDF sintetiza el avance, aunque alguna conexión con el notebook o algún hallazgo podría quedar mejor explicitado.
+1 pts Insuficiente El PDF resume de forma parcial el trabajo y las referencias al notebook son escasas o poco útiles.
+0 pts Deficiente/No cumple No presenta una síntesis técnica clara o el PDF no permite conectar el trabajo desarrollado con el notebook.
+	
+3 pts
+Puntos totales: 90

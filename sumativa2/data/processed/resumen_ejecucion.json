@@ -14,6 +14,7 @@
     "4.4",
     "4.5",
     "4.6",
+    "5.0",
     "5.1",
     "5.2",
     "5.3",
@@ -35,6 +36,7 @@
     "8.2",
     "8.3",
     "8.4",
+    "8.4b",
     "8.5",
     "8.6",
     "8.7",
@@ -56,7 +58,8 @@
     "8.1",
     "8.2",
     "8.3",
-    "8.4"
+    "8.4",
+    "9.1"
   ],
   "comprobaciones": {
     "Huella fuente principal": true,
@@ -76,6 +79,15 @@
     "Todas las tasas están en 0–100": true,
     "V de Cramér acotada": true,
     "Señalados contados sobre válidos": true,
-    "Seis preguntas con respuesta": true
+    "Seis preguntas con respuesta": true,
+    "Cifra citada P3: 74,20 % y 18,89 %": true,
+    "Cifra citada P3: brecha 59,92 / 76,36 / 36,46 pp": true,
+    "Cifra citada P3: V de sexo 0,543": true,
+    "Cifra citada P4: 30,35 / 57,88 / 16,13 %": true,
+    "Cifra citada P5: edad 0–11 57,35 % y 60+ 26,92 %": true,
+    "Cifra citada P5: Spearman 0,135 / −0,287 / −0,165 / −0,244": true,
+    "Cifra citada D4: 38,38 % → 41,20 % sin coincidencias": true,
+    "Cifra citada D17: asimetría 4,79 → 0,39": true,
+    "Cifra citada P6: 104 de 116 señaladas en 1.ª; 20 locales": true
   }
 }

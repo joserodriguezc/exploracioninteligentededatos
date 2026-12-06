@@ -1,0 +1,9 @@
+,tipo,problema,registros,alternativa considerada,decisión,justificación,evidencia
+0,Faltante,Edad,177,Imputar mediana o mediana por sexo × clase,No imputar; marcar age_missing y excluir solo en cálculos de edad (D6/D8),"La falta depende de la clase (27,70 % en 3.ª frente a 5,98 % en 2.ª); imputar fijaría edades no observadas y alteraría las distribuciones descriptivas","Tablas 4.2, 5.2 y 8.2"
+1,Faltante,Cubierta,688,Imputar por clase o eliminar la columna,Conservar con deck_missing; sin tasas por cubierta (D10),"77,22 % ausente y 97,56 % en 3.ª clase: no hay base para imputar",Tablas 4.1–4.2
+2,Faltante,Puerto,2,Imputar la moda (S),Conservar NA; quedan como no enlazados en V.2,Son dos casos: imputar inventaría un dato con efecto mínimo; mantenerlos visibles es más trazable,Tablas 5.4–5.5
+3,Duplicado,Fila completa,107,drop_duplicates(),Conservar (D4) y evaluar sensibilidad,"Sin nombre, ticket ni ID no se distingue una persona repetida de pasajeros con igual perfil; eliminarlas movería la supervivencia de 38,38 % a 41,20 % (+2,82 pp)",Tablas 4.5 y 9.6
+4,Inconsistencia,"class, alive, embark_town",3,Mantener las 15 columnas,Retirar de la copia analítica (D7),"Coinciden al 100 % con pclass, survived y embarked; mantenerlas duplica evidencia",Tablas 4.4 y 5.2
+5,Inconsistencia,who / adult_male sin edad,177,Usar who para recuperar niños sin edad,No corregir ni usar como sustituto de age (D10),who se construye con una edad que falta y asigna man o woman a todos esos registros,Tabla 4.5
+6,Valor extremo,Tarifa 0 o > 500,18,Recortar o winsorizar,"Conservar; mediana, log1p y sensibilidad (D9/D17)",No hay evidencia de error de registro; son plausibles (IX),Tablas 9.3–9.5
+7,Corrección,Formato de sex y embarked,0,Corregir espacios y mayúsculas,Normalizar tipos y etiquetas (D12),La revisión no encuentra valores a corregir; se normaliza igual para asegurar el cruce,Tabla 5.1

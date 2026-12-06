@@ -1,0 +1,7 @@
+,prioridad,problema,cantidad,impacto,acción prevista
+0,Alta,Edad incompleta,177,P2/P5: denominadores y composición,No imputar; máscara por análisis
+1,Alta,Cubierta incompleta,688,P1: cobertura insuficiente,"Conservar para diagnóstico, sin tasas por cubierta"
+2,Alta,Unicidad no verificable,107,P3–P5: posible alteración de conteos,Conservar; escenario de sensibilidad
+3,Media,Puerto faltante,2,P5 e integración: no enlazados,No imputar; informar exclusión analítica
+4,Media,Columnas redundantes,3,Doble interpretación de la misma información,Verificar concordancia y retirar de df_analitico
+5,Media,Tarifas cero / >500,18,P2/P6: media y extremos,Conservar; Tukey y sensibilidad

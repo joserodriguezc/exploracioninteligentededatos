@@ -1,0 +1,7 @@
+,pregunta,resultado,interpretación,evidencia
+0,P1,Edad: 177 NA; cubierta: 688; 107 coincidencias posteriores,Disponibilidad desigual y unicidad no verificable; no eliminación global,4.1–4.6; 5.4
+1,P2,"Medianas: edad 28,00; tarifa 14,45; asimetría tarifa 4,79",Edad con casos disponibles; tarifa con cola derecha,7.1; Figura 7.1
+2,P3,"Mujeres 74,20 %; hombres 18,89 %",Mayor tasa femenina en las tres clases; asociación descriptiva,8.1a–c; Figura 8.2
+3,P4,"Solo (1): 30,35 %; 2–4: 57,88 %; 5 o más: 16,13 %",Asociación no monótona; tamaños grandes poco frecuentes; sin ID familiar,8.1d–e; Figura 8.1
+4,P5,"Spearman edad–tarifa 0,135; puerto analizado con n=889",Diferencias entre puertos acompañadas de distinta composición por clase y sexo,8.4–8.7; Figura 8.4
+5,P6,age: 11 señalados; fare: 116 señalados,Atípico no equivale a error; sensibilidad sin cambiar la base,9.1–9.6

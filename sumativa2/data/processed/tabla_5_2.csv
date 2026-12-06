@@ -1,0 +1,16 @@
+,original,tras limpieza,estado
+survived,0,0.0,conservada
+pclass,0,0.0,conservada
+sex,0,0.0,conservada
+age,177,177.0,conservada
+sibsp,0,0.0,conservada
+parch,0,0.0,conservada
+fare,0,0.0,conservada
+embarked,2,2.0,conservada
+class,0,,retirada de copia analítica
+who,0,0.0,conservada
+adult_male,0,0.0,conservada
+deck,688,688.0,conservada
+embark_town,2,,retirada de copia analítica
+alive,0,,retirada de copia analítica
+alone,0,0.0,conservada

@@ -1,0 +1,25 @@
+,variable,tipo,significado,procedencia,faltantes
+0,registro_fila,int64,"Posición original, comenzando en 1; no es ID de persona",auditoría local,0
+1,survived,int64,"Sobrevivió (0 = no, 1 = sí)",Titanic seaborn,0
+2,pclass,int64,"Clase del pasaje (1, 2, 3)",Titanic seaborn,0
+3,sex,string,Sexo del pasajero,Titanic seaborn,0
+4,age,float64,Edad en años,Titanic seaborn,177
+5,sibsp,int64,N.º de hermanos/cónyuges a bordo,Titanic seaborn,0
+6,parch,int64,N.º de padres/hijos a bordo,Titanic seaborn,0
+7,fare,float64,Tarifa pagada (libras esterlinas),Titanic seaborn,0
+8,embarked,string,"Puerto de embarque (C, Q, S)",Titanic seaborn,2
+9,who,str,Categoría: man / woman / child,Titanic seaborn,0
+10,adult_male,bool,Hombre adulto (bool),Titanic seaborn,0
+11,deck,category,Cubierta del camarote (A–G),Titanic seaborn,688
+12,alone,bool,Viaja solo (sibsp + parch = 0),Titanic seaborn,0
+13,age_missing,bool,Indica edad ausente,age,0
+14,deck_missing,bool,Indica cubierta ausente,deck,0
+15,embarked_missing,bool,Indica puerto ausente,embarked,0
+16,puerto_fuente,str,Nombre de puerto en catálogo histórico,Royal Museums Greenwich,2
+17,orden_escala,Int64,"Orden de escalas de embarque: 1 Southampton, 2 Cherbourg, 3 Queenstown",Royal Museums Greenwich,2
+18,fecha_salida,datetime64[us],Fecha de salida de la escala; sin hora ni zona,Royal Museums Greenwich,2
+19,estado_enlace,category,both o left_only; auditoría del cruce,merge,0
+20,family_size,int64,Familiares registrados más el pasajero,sibsp + parch + 1,0
+21,family_group,category,"Tamaño: 1, 2–4 o >=5",family_size,0
+22,age_group,category,Intervalos operativos de edad; conserva NA,age,177
+23,fare_log1p,float64,ln(1 + tarifa registrada),fare,0

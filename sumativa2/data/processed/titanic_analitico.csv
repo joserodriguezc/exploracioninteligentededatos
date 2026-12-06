@@ -6,8 +6,8 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 5,0,3,male,35.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
 6,0,3,male,,0,0,8.4583,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.246892662898172
 7,0,1,male,54.0,0,0,51.8625,S,man,True,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.967694202798607
-8,0,3,male,2.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.094445746490024
-9,1,3,female,27.0,0,2,11.1333,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.4959537387180646
+8,0,3,male,2.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.0944457464900235
+9,1,3,female,27.0,0,2,11.1333,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.495953738718064
 10,1,2,female,14.0,1,0,30.0708,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,12–17,3.436268471383741
 11,1,3,female,4.0,1,1,16.7,S,child,False,G,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.8735646395797834
 12,1,1,female,58.0,0,0,26.55,S,woman,False,C,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.3160025355989236
@@ -16,14 +16,14 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 15,0,3,female,14.0,0,0,7.8542,S,child,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),12–17,2.180891922715322
 16,1,2,female,55.0,0,0,16.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.833213344056216
 17,0,3,male,2.0,4,1,29.125,Q,child,False,,False,False,True,False,Queenstown,3,1912-04-11,both,6,5 o más,0–11,3.405355391810819
-18,1,2,male,,0,0,13.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.639057329615259
+18,1,2,male,,0,0,13.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.6390573296152584
 19,0,3,female,31.0,1,0,18.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.9444389791664403
 20,1,3,female,,0,0,7.225,C,woman,False,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1071782966514356
 21,0,2,male,35.0,0,0,26.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.295836866004329
-22,1,2,male,34.0,0,0,13.0,S,man,True,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+22,1,2,male,34.0,0,0,13.0,S,man,True,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 23,1,3,female,15.0,0,0,8.0292,Q,child,False,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),12–17,2.2004637699272855
 24,1,1,male,28.0,0,0,35.5,S,man,True,A,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.597312260588446
-25,0,3,female,8.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.094445746490024
+25,0,3,female,8.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.0944457464900235
 26,1,3,female,38.0,1,5,31.3875,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,7,5 o más,18–39,3.4777725458882283
 27,0,3,male,,0,0,7.225,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1071782966514356
 28,0,1,male,19.0,3,2,263.0,S,man,True,C,False,False,False,False,Southampton,1,1912-04-10,both,6,5 o más,18–39,5.575949103146316
@@ -39,7 +39,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 38,0,3,male,21.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
 39,0,3,female,18.0,2,0,18.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.9444389791664403
 40,1,3,female,14.0,1,0,11.2417,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,12–17,2.5048481563289
-41,0,3,female,40.0,1,0,9.475,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,40–59,2.3489914658082016
+41,0,3,female,40.0,1,0,9.475,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,40–59,2.348991465808201
 42,0,2,female,27.0,1,0,21.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.091042453358316
 43,0,3,male,,0,0,7.8958,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1855792552411137
 44,1,2,female,3.0,1,2,41.5792,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,4,2–4,0–11,3.7513658711253766
@@ -47,8 +47,8 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 46,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
 47,0,3,male,,1,0,15.5,Q,man,True,,False,True,True,False,Queenstown,3,1912-04-11,both,2,2–4,,2.803360380906535
 48,1,3,female,,0,0,7.75,Q,woman,False,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
-49,0,3,male,,2,0,21.6792,C,man,True,,False,True,True,False,Cherbourg,2,1912-04-10,both,3,2–4,,3.121448204868825
-50,0,3,female,18.0,1,0,17.8,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.9338568698359033
+49,0,3,male,,2,0,21.6792,C,man,True,,False,True,True,False,Cherbourg,2,1912-04-10,both,3,2–4,,3.1214482048688246
+50,0,3,female,18.0,1,0,17.8,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.9338568698359038
 51,0,3,male,7.0,4,1,39.6875,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,0–11,3.705920919968788
 52,0,3,male,21.0,0,0,7.8,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.174751721484161
 53,1,1,female,49.0,1,0,76.7292,C,woman,False,D,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,40–59,4.353230991152628
@@ -73,7 +73,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 72,0,3,female,16.0,5,2,46.9,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,8,5 o más,12–17,3.8691155044168695
 73,0,2,male,21.0,0,0,73.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.310799125385514
 74,0,3,male,26.0,1,0,14.4542,C,man,True,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,2.737880811060884
-75,1,3,male,32.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.051711901657239
+75,1,3,male,32.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.05171190165724
 76,0,3,male,25.0,0,0,7.65,S,man,True,F,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.157559320943788
 77,0,3,male,,0,0,7.8958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1855792552411137
 78,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
@@ -122,7 +122,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 121,0,2,male,21.0,2,0,73.5,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,4.310799125385514
 122,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
 123,0,2,male,32.5,1,0,30.0708,C,man,True,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,3.436268471383741
-124,1,2,female,32.5,0,0,13.0,S,woman,False,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+124,1,2,female,32.5,0,0,13.0,S,woman,False,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 125,0,1,male,54.0,0,1,77.2875,S,man,True,D,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,40–59,4.360387947851531
 126,1,3,male,12.0,1,0,11.2417,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,12–17,2.5048481563289
 127,0,3,male,,0,0,7.75,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
@@ -130,10 +130,10 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 129,1,3,female,,1,1,22.3583,C,woman,False,F,False,True,False,False,Cherbourg,2,1912-04-10,both,3,2–4,,3.1509523813392697
 130,0,3,male,45.0,0,0,6.975,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.076311648670908
 131,0,3,male,33.0,0,0,7.8958,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
-132,0,3,male,20.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+132,0,3,male,20.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 133,0,3,female,47.0,1,0,14.5,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,40–59,2.740840023925201
 134,1,2,female,29.0,1,0,26.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.295836866004329
-135,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+135,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 136,0,2,male,23.0,0,0,15.0458,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.775447133088262
 137,1,1,female,19.0,0,2,26.2833,S,woman,False,D,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.3062747934011893
 138,0,1,male,37.0,1,0,53.1,S,man,True,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.9908341858524357
@@ -148,7 +148,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 147,1,3,male,27.0,0,0,7.7958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.174274334826008
 148,0,3,female,9.0,2,2,34.375,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.5660053559634015
 149,0,2,male,36.5,0,2,26.0,S,man,True,F,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.295836866004329
-150,0,2,male,42.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+150,0,2,male,42.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 151,0,2,male,51.0,0,0,12.525,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6045398247325453
 152,1,1,female,22.0,1,0,66.6,S,woman,False,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.213607983048918
 153,0,3,male,55.5,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.2027647577118348
@@ -168,16 +168,16 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 167,1,1,female,,0,1,55.0,S,woman,False,E,False,True,False,False,Southampton,1,1912-04-10,both,2,2–4,,4.02535169073515
 168,0,3,female,45.0,1,4,27.9,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,40–59,3.3638415951183864
 169,0,1,male,,0,0,25.925,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,3.2930552230424524
-170,0,3,male,28.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.051711901657239
+170,0,3,male,28.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.05171190165724
 171,0,1,male,61.0,0,0,33.5,S,man,True,B,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),60 o más,3.5409593240373143
 172,0,3,male,4.0,4,1,29.125,Q,child,False,,False,False,True,False,Queenstown,3,1912-04-11,both,6,5 o más,0–11,3.405355391810819
-173,1,3,female,1.0,1,1,11.1333,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.4959537387180646
+173,1,3,female,1.0,1,1,11.1333,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.495953738718064
 174,0,3,male,21.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
 175,0,1,male,56.0,0,0,30.6958,C,man,True,A,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,3.4561841799918147
 176,0,3,male,18.0,1,1,7.8542,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.180891922715322
 177,0,3,male,,3,1,25.4667,S,man,True,,False,True,True,False,Southampton,1,1912-04-10,both,5,5 o más,,3.275887339030031
 178,0,1,female,50.0,0,0,28.7125,C,woman,False,C,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,3.391567832686312
-179,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+179,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 180,0,3,male,36.0,0,0,0.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,0.0
 181,0,3,female,,8,2,69.55,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,11,5 o más,,4.256321678298823
 182,0,2,male,,0,0,15.05,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.775708849576025
@@ -189,16 +189,16 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 188,1,1,male,45.0,0,0,26.55,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.3160025355989236
 189,0,3,male,40.0,1,1,15.5,Q,man,True,,False,False,True,False,Queenstown,3,1912-04-11,both,3,2–4,40–59,2.803360380906535
 190,0,3,male,36.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
-191,1,2,female,32.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-192,0,2,male,19.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+191,1,2,female,32.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+192,0,2,male,19.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 193,1,3,female,19.0,1,0,7.8542,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.180891922715322
 194,1,2,male,3.0,1,1,26.0,S,child,False,F,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,0–11,3.295836866004329
 195,1,1,female,44.0,0,0,27.7208,C,woman,False,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,3.357621598945279
 196,1,1,female,58.0,0,0,146.5208,C,woman,False,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,4.993969182787072
 197,0,3,male,,0,0,7.75,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
-198,0,3,male,42.0,0,1,8.4042,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,40–59,2.241156397997397
+198,0,3,male,42.0,0,1,8.4042,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,40–59,2.2411563979973974
 199,1,3,female,,0,0,7.75,Q,woman,False,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
-200,0,2,female,24.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+200,0,2,female,24.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 201,0,3,male,28.0,0,0,9.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3513752571634776
 202,0,3,male,,8,2,69.55,S,man,True,,False,True,True,False,Southampton,1,1912-04-10,both,11,5 o más,,4.256321678298823
 203,0,3,male,34.0,0,0,6.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0143428636837015
@@ -209,10 +209,10 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 208,1,3,male,26.0,0,0,18.7875,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.9850504252071306
 209,1,3,female,16.0,0,0,7.75,Q,woman,False,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),12–17,2.169053700369523
 210,1,1,male,40.0,0,0,31.0,C,man,True,A,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,3.4657359027997265
-211,0,3,male,24.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+211,0,3,male,24.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 212,1,2,female,35.0,0,0,21.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.091042453358316
 213,0,3,male,22.0,0,0,7.25,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
-214,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+214,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 215,0,3,male,,1,0,7.75,Q,man,True,,False,True,True,False,Queenstown,3,1912-04-11,both,2,2–4,,2.169053700369523
 216,1,1,female,31.0,1,0,113.275,C,woman,False,D,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,4.738607824217808
 217,1,3,female,27.0,0,0,7.925,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
@@ -220,14 +220,14 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 219,1,1,female,32.0,0,0,76.2917,C,woman,False,D,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,4.347586575960343
 220,0,2,male,30.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4423470353692043
 221,1,3,male,16.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),12–17,2.2027647577118348
-222,0,2,male,27.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+222,0,2,male,27.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 223,0,3,male,51.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.2027647577118348
 224,0,3,male,,0,0,7.8958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1855792552411137
 225,1,1,male,38.0,1,0,90.0,S,man,True,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.51085950651685
 226,0,3,male,22.0,0,0,9.35,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.336986519711378
 227,1,2,male,19.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4423470353692043
 228,0,3,male,20.5,0,0,7.25,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
-229,0,2,male,18.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+229,0,2,male,18.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 230,0,3,female,,3,1,25.4667,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,5,5 o más,,3.275887339030031
 231,1,1,female,35.0,1,0,83.475,S,woman,False,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.436455632600354
 232,0,3,male,29.0,0,0,7.775,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1719067693519296
@@ -287,7 +287,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 286,0,3,male,33.0,0,0,8.6625,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.2682524139135403
 287,1,3,male,30.0,0,0,9.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3513752571634776
 288,0,3,male,22.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
-289,1,2,male,42.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+289,1,2,male,42.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 290,1,3,female,22.0,0,0,7.75,Q,woman,False,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),18–39,2.169053700369523
 291,1,1,female,26.0,0,0,78.85,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.380149874661021
 292,1,1,female,19.0,1,0,91.0792,C,woman,False,B,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,4.5226490762785785
@@ -326,7 +326,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 325,0,3,male,,8,2,69.55,S,man,True,,False,True,True,False,Southampton,1,1912-04-10,both,11,5 o más,,4.256321678298823
 326,1,1,female,36.0,0,0,135.6333,C,woman,False,C,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,4.91730069488021
 327,0,3,male,61.0,0,0,6.2375,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),60 o más,1.9792758428991135
-328,1,2,female,36.0,0,0,13.0,S,woman,False,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+328,1,2,female,36.0,0,0,13.0,S,woman,False,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 329,1,3,female,31.0,1,1,20.525,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.0692150503137943
 330,1,1,female,16.0,0,1,57.9792,C,woman,False,B,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,12–17,4.077184839375167
 331,1,3,female,,2,0,23.25,Q,woman,False,,False,True,True,False,Queenstown,3,1912-04-11,both,3,2–4,,3.188416617383492
@@ -341,28 +341,28 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 340,0,1,male,45.0,0,0,35.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.597312260588446
 341,1,2,male,2.0,1,1,26.0,S,child,False,F,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,0–11,3.295836866004329
 342,1,1,female,24.0,3,2,263.0,S,woman,False,C,False,False,False,False,Southampton,1,1912-04-10,both,6,5 o más,18–39,5.575949103146316
-343,0,2,male,28.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-344,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-345,0,2,male,36.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-346,1,2,female,24.0,0,0,13.0,S,woman,False,F,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-347,1,2,female,40.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+343,0,2,male,28.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+344,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+345,0,2,male,36.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+346,1,2,female,24.0,0,0,13.0,S,woman,False,F,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+347,1,2,female,40.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 348,1,3,female,,1,0,16.1,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,2,2–4,,2.8390784635086144
-349,1,3,male,3.0,1,1,15.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.827313621929028
+349,1,3,male,3.0,1,1,15.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.8273136219290276
 350,0,3,male,42.0,0,0,8.6625,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.2682524139135403
 351,0,3,male,23.0,0,0,9.225,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3248357019288655
 352,0,1,male,,0,0,35.0,S,man,True,C,True,True,False,False,Southampton,1,1912-04-10,both,1,Solo (1),,3.58351893845611
 353,0,3,male,15.0,1,1,7.2292,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,3,2–4,12–17,2.1076888046179385
-354,0,3,male,25.0,1,0,17.8,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.9338568698359033
+354,0,3,male,25.0,1,0,17.8,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.9338568698359038
 355,0,3,male,,0,0,7.225,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1071782966514356
 356,0,3,male,28.0,0,0,9.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3513752571634776
 357,1,1,female,22.0,0,1,55.0,S,woman,False,E,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.02535169073515
-358,0,2,female,38.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+358,0,2,female,38.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 359,1,3,female,,0,0,7.8792,Q,woman,False,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.1837114628556327
 360,1,3,female,,0,0,7.8792,Q,woman,False,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.1837114628556327
 361,0,3,male,40.0,1,4,27.9,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,40–59,3.3638415951183864
 362,0,2,male,29.0,1,0,27.7208,C,man,True,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,3.357621598945279
 363,0,3,female,45.0,0,1,14.4542,C,woman,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,40–59,2.737880811060884
-364,0,3,male,35.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+364,0,3,male,35.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 365,0,3,male,,1,0,15.5,Q,man,True,,False,True,True,False,Queenstown,3,1912-04-11,both,2,2–4,,2.803360380906535
 366,0,3,male,30.0,0,0,7.25,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
 367,1,1,female,60.0,1,0,75.25,C,woman,False,D,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,60 o más,4.334017415487521
@@ -373,7 +373,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 372,0,3,male,18.0,1,0,6.4958,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.0143428636837015
 373,0,3,male,19.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
 374,0,1,male,22.0,0,0,135.6333,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,4.91730069488021
-375,0,3,female,3.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.094445746490024
+375,0,3,female,3.0,3,1,21.075,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,0–11,3.0944457464900235
 376,1,1,female,,1,0,82.1708,C,woman,False,,False,True,True,False,Cherbourg,2,1912-04-10,both,2,2–4,,4.420896324687287
 377,1,3,female,22.0,0,0,7.25,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
 378,0,1,male,27.0,0,2,211.5,C,man,True,C,False,False,False,False,Cherbourg,2,1912-04-10,both,3,2–4,18–39,5.358941988364472
@@ -386,7 +386,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 385,0,3,male,,0,0,7.8958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1855792552411137
 386,0,2,male,18.0,0,0,73.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.310799125385514
 387,0,3,male,1.0,5,2,46.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,8,5 o más,0–11,3.8691155044168695
-388,1,2,female,36.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+388,1,2,female,36.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 389,0,3,male,,0,0,7.7292,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.1666737276227077
 390,1,2,female,17.0,0,0,12.0,C,woman,False,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),12–17,2.5649493574615367
 391,1,1,male,36.0,1,2,120.0,S,man,True,B,False,False,False,False,Southampton,1,1912-04-10,both,4,2–4,18–39,4.795790545596741
@@ -416,12 +416,12 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 415,1,3,male,44.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.188856327665703
 416,0,3,female,,0,0,8.05,S,woman,False,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
 417,1,2,female,34.0,1,1,32.5,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.5115454388310208
-418,1,2,female,18.0,0,2,13.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.639057329615259
-419,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+418,1,2,female,18.0,0,2,13.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.6390573296152584
+419,0,2,male,30.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 420,0,3,female,10.0,0,2,24.15,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,3.224857896545748
 421,0,3,male,,0,0,7.8958,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1855792552411137
 422,0,3,male,21.0,0,0,7.7333,Q,man,True,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),18–39,2.167143305297764
-423,0,3,male,29.0,0,0,7.875,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1832383353614793
+423,0,3,male,29.0,0,0,7.875,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1832383353614797
 424,0,3,female,28.0,1,1,14.4,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,2.7343675094195836
 425,0,3,male,18.0,1,1,20.2125,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.0545906305603445
 426,0,3,male,,0,0,7.25,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1102132003465894
@@ -442,7 +442,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 441,1,2,female,45.0,1,1,26.25,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,40–59,3.305053521109253
 442,0,3,male,20.0,0,0,9.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3513752571634776
 443,0,3,male,25.0,1,0,7.775,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.1719067693519296
-444,1,2,female,28.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+444,1,2,female,28.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 445,1,3,male,,0,0,8.1125,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2096470973347766
 446,1,1,male,4.0,0,2,81.8583,S,child,False,A,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,0–11,4.417131919904876
 447,1,2,female,13.0,0,1,19.5,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,12–17,3.0204248861443626
@@ -462,9 +462,9 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 461,1,1,male,48.0,0,0,26.55,S,man,True,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.3160025355989236
 462,0,3,male,34.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
 463,0,1,male,47.0,0,0,38.5,S,man,True,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.676300671907076
-464,0,2,male,48.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+464,0,2,male,48.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 465,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
-466,0,3,male,38.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+466,0,3,male,38.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 467,0,2,male,,0,0,0.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,0.0
 468,0,1,male,56.0,0,0,26.55,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.3160025355989236
 469,0,3,male,,0,0,7.725,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.1661924680884908
@@ -488,7 +488,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 487,1,1,female,35.0,1,0,90.0,S,woman,False,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.51085950651685
 488,0,1,male,58.0,0,0,29.7,C,man,True,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,3.4242626545931514
 489,0,3,male,30.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
-490,1,3,male,9.0,1,1,15.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.827313621929028
+490,1,3,male,9.0,1,1,15.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.8273136219290276
 491,0,3,male,,1,0,19.9667,S,man,True,,False,True,True,False,Southampton,1,1912-04-10,both,2,2–4,,3.0429354648621407
 492,0,3,male,21.0,0,0,7.25,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
 493,0,1,male,55.0,0,0,30.5,S,man,True,C,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.449987545831587
@@ -508,7 +508,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 507,1,2,female,33.0,0,2,26.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.295836866004329
 508,1,1,male,,0,0,26.55,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,3.3160025355989236
 509,0,3,male,28.0,0,0,22.525,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.1580636854714434
-510,1,3,male,26.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.051711901657239
+510,1,3,male,26.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.05171190165724
 511,1,3,male,29.0,0,0,7.75,Q,man,True,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),18–39,2.169053700369523
 512,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
 513,1,1,male,36.0,0,0,26.2875,S,man,True,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.3064287218760624
@@ -566,7 +566,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 565,0,3,female,,0,0,8.05,S,woman,False,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
 566,0,3,male,24.0,2,0,24.15,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.224857896545748
 567,0,3,male,19.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
-568,0,3,female,29.0,0,4,21.075,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,18–39,3.094445746490024
+568,0,3,female,29.0,0,4,21.075,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,18–39,3.0944457464900235
 569,0,3,male,,0,0,7.2292,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,2.1076888046179385
 570,1,3,male,32.0,0,0,7.8542,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.180891922715322
 571,1,2,male,62.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),60 o más,2.4423470353692043
@@ -575,7 +575,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 574,1,3,female,,0,0,7.75,Q,woman,False,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
 575,0,3,male,16.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),12–17,2.2027647577118348
 576,0,3,male,19.0,0,0,14.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.740840023925201
-577,1,2,female,34.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+577,1,2,female,34.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 578,1,1,female,39.0,1,0,55.9,S,woman,False,E,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.041295341132285
 579,0,3,female,,1,0,14.4583,C,woman,False,,False,True,True,False,Cherbourg,2,1912-04-10,both,2,2–4,,2.738146075922933
 580,1,3,male,32.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
@@ -610,7 +610,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 609,1,2,female,22.0,1,2,41.5792,C,woman,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,4,2–4,18–39,3.7513658711253766
 610,1,1,female,40.0,0,0,153.4625,S,woman,False,C,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,5.039951348430309
 611,0,3,female,39.0,1,5,31.275,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,7,5 o más,18–39,3.4742929367327062
-612,0,3,male,,0,0,7.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.085672091430472
+612,0,3,male,,0,0,7.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.0856720914304723
 613,1,3,female,,1,0,15.5,Q,woman,False,,False,True,True,False,Queenstown,3,1912-04-11,both,2,2–4,,2.803360380906535
 614,0,3,male,,0,0,7.75,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
 615,0,3,male,35.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
@@ -634,7 +634,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 633,1,1,male,32.0,0,0,30.5,C,man,True,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,3.449987545831587
 634,0,1,male,,0,0,0.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,0.0
 635,0,3,female,9.0,3,2,27.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,0–11,3.3638415951183864
-636,1,2,female,28.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+636,1,2,female,28.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 637,0,3,male,32.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
 638,0,2,male,31.0,1,1,26.25,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.305053521109253
 639,0,3,female,41.0,0,5,39.6875,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,40–59,3.705920919968788
@@ -642,7 +642,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 641,0,3,male,20.0,0,0,7.8542,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.180891922715322
 642,1,1,female,24.0,0,0,69.3,C,woman,False,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,4.252771798816619
 643,0,3,female,2.0,3,2,27.9,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,0–11,3.3638415951183864
-644,1,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.051711901657239
+644,1,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.05171190165724
 645,1,3,female,0.75,2,1,19.2583,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,4,2–4,0–11,3.0085645861193133
 646,1,1,male,48.0,1,0,76.7292,C,man,True,D,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,40–59,4.353230991152628
 647,0,3,male,19.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
@@ -657,7 +657,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 656,0,2,male,24.0,2,0,73.5,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,4.310799125385514
 657,0,3,male,,0,0,7.8958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1855792552411137
 658,0,3,female,32.0,1,1,15.5,Q,woman,False,,False,False,True,False,Queenstown,3,1912-04-11,both,3,2–4,18–39,2.803360380906535
-659,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+659,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 660,0,1,male,58.0,0,2,113.275,C,man,True,D,False,False,False,False,Cherbourg,2,1912-04-10,both,3,2–4,40–59,4.738607824217808
 661,1,1,male,50.0,2,0,133.65,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,40–59,4.902678819257608
 662,0,3,male,40.0,0,0,7.225,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),40–59,2.1071782966514356
@@ -665,14 +665,14 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 664,0,3,male,36.0,0,0,7.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.139571923732859
 665,1,3,male,20.0,1,0,7.925,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.188856327665703
 666,0,2,male,32.0,2,0,73.5,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,4.310799125385514
-667,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+667,0,2,male,25.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 668,0,3,male,,0,0,7.775,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1719067693519296
 669,0,3,male,43.0,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.2027647577118348
 670,1,1,female,,1,0,52.0,S,woman,False,C,False,True,False,False,Southampton,1,1912-04-10,both,2,2–4,,3.970291913552122
 671,1,2,female,40.0,1,1,39.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,40–59,3.6888794541139363
 672,0,1,male,31.0,1,0,52.0,S,man,True,B,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.970291913552122
 673,0,2,male,70.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),60 o más,2.4423470353692043
-674,1,2,male,31.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+674,1,2,male,31.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 675,0,2,male,,0,0,0.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,0.0
 676,0,3,male,18.0,0,0,7.775,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1719067693519296
 677,0,3,male,24.5,0,0,8.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2027647577118348
@@ -691,7 +691,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 690,1,1,female,15.0,0,1,211.3375,S,child,False,B,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,12–17,5.35817698994543
 691,1,1,male,31.0,1,0,57.0,S,man,True,B,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,4.060443010546419
 692,1,3,female,4.0,0,1,13.4167,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,0–11,2.668387256845834
-693,1,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.051711901657239
+693,1,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.05171190165724
 694,0,3,male,25.0,0,0,7.225,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.1071782966514356
 695,0,1,male,60.0,0,0,26.55,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),60 o más,3.3160025355989236
 696,0,2,male,52.0,0,0,13.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6741486494265287
@@ -713,7 +713,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 712,0,1,male,,0,0,26.55,S,man,True,C,True,True,False,False,Southampton,1,1912-04-10,both,1,Solo (1),,3.3160025355989236
 713,1,1,male,48.0,1,0,52.0,S,man,True,C,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,40–59,3.970291913552122
 714,0,3,male,29.0,0,0,9.4833,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3497835148230464
-715,0,2,male,52.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+715,0,2,male,52.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 716,0,3,male,19.0,0,0,7.65,S,man,True,F,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.157559320943788
 717,1,1,female,38.0,0,0,227.525,C,woman,False,C,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,5.4316456135398825
 718,1,2,female,27.0,0,0,10.5,S,woman,False,E,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4423470353692043
@@ -721,8 +721,8 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 720,0,3,male,33.0,0,0,7.775,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1719067693519296
 721,1,2,female,6.0,0,1,33.0,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,0–11,3.5263605246161616
 722,0,3,male,17.0,1,0,7.0542,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,12–17,2.086193694502369
-723,0,2,male,34.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-724,0,2,male,50.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+723,0,2,male,34.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+724,0,2,male,50.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 725,1,1,male,27.0,1,0,53.1,S,man,True,E,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.9908341858524357
 726,0,3,male,20.0,0,0,8.6625,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2682524139135403
 727,1,2,female,30.0,3,0,21.0,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,4,2–4,18–39,3.091042453358316
@@ -732,8 +732,8 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 731,1,1,female,29.0,0,0,211.3375,S,woman,False,B,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,5.35817698994543
 732,0,3,male,11.0,0,0,18.7875,C,child,False,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),0–11,2.9850504252071306
 733,0,2,male,,0,0,0.0,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,0.0
-734,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-735,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+734,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+735,0,2,male,23.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 736,0,3,male,28.5,0,0,16.1,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.8390784635086144
 737,0,3,female,48.0,1,3,34.375,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,5,5 o más,40–59,3.5660053559634015
 738,1,1,male,35.0,0,0,512.3292,C,man,True,B,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,6.240917354759096
@@ -746,7 +746,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 745,1,3,male,31.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
 746,0,1,male,70.0,1,1,71.0,S,man,True,B,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,60 o más,4.276666119016055
 747,0,3,male,16.0,1,1,20.25,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,12–17,3.056356895370426
-748,1,2,female,30.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+748,1,2,female,30.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 749,0,1,male,19.0,1,0,53.1,S,man,True,D,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.9908341858524357
 750,0,3,male,31.0,0,0,7.75,Q,man,True,,True,False,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),18–39,2.169053700369523
 751,1,2,female,4.0,1,1,23.0,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,3.1780538303479458
@@ -783,7 +783,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 782,1,1,female,17.0,1,0,57.0,S,woman,False,B,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,12–17,4.060443010546419
 783,0,1,male,29.0,0,0,30.0,S,man,True,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.4339872044851463
 784,0,3,male,,1,2,23.45,S,man,True,,False,True,True,False,Southampton,1,1912-04-10,both,4,2–4,,3.196630215920881
-785,0,3,male,25.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+785,0,3,male,25.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 786,0,3,male,25.0,0,0,7.25,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1102132003465894
 787,1,3,female,18.0,0,0,7.4958,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.139571923732859
 788,0,3,male,8.0,4,1,29.125,Q,child,False,,False,False,True,False,Queenstown,3,1912-04-11,both,6,5 o más,0–11,3.405355391810819
@@ -794,12 +794,12 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 793,0,3,female,,8,2,69.55,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,11,5 o más,,4.256321678298823
 794,0,1,male,,0,0,30.6958,C,man,True,,True,True,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,3.4561841799918147
 795,0,3,male,25.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
-796,0,2,male,39.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+796,0,2,male,39.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 797,1,1,female,49.0,0,0,25.9292,S,woman,False,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.2932111997353943
 798,1,3,female,31.0,0,0,8.6833,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.270402752283094
 799,0,3,male,30.0,0,0,7.2292,C,man,True,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,2.1076888046179385
 800,0,3,female,30.0,1,1,24.15,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.224857896545748
-801,0,2,male,34.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+801,0,2,male,34.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 802,1,2,female,31.0,1,1,26.25,S,woman,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,18–39,3.305053521109253
 803,1,1,male,11.0,1,2,120.0,S,child,False,B,False,False,False,False,Southampton,1,1912-04-10,both,4,2–4,0–11,4.795790545596741
 804,1,3,male,0.42,0,1,8.5167,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,0–11,2.2530481500547457
@@ -807,9 +807,9 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 806,0,3,male,31.0,0,0,7.775,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1719067693519296
 807,0,1,male,39.0,0,0,0.0,S,man,True,A,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,0.0
 808,0,3,female,18.0,0,0,7.775,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1719067693519296
-809,0,2,male,39.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+809,0,2,male,39.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 810,1,1,female,33.0,1,0,53.1,S,woman,False,E,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,3.9908341858524357
-811,0,3,male,26.0,0,0,7.8875,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1846457951293594
+811,0,3,male,26.0,0,0,7.8875,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.184645795129359
 812,0,3,male,39.0,0,0,24.15,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.224857896545748
 813,0,2,male,35.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4423470353692043
 814,0,3,female,6.0,4,2,31.275,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,7,5 o más,0–11,3.4742929367327062
@@ -825,7 +825,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 824,1,3,female,27.0,0,1,12.475,S,woman,False,E,False,False,False,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.600836116795061
 825,0,3,male,2.0,4,1,39.6875,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,6,5 o más,0–11,3.705920919968788
 826,0,3,male,,0,0,6.95,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.0731719286662407
-827,0,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.051711901657239
+827,0,3,male,,0,0,56.4958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,4.05171190165724
 828,1,2,male,1.0,0,2,37.0042,C,child,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,3,2–4,0–11,3.637696679934592
 829,1,3,male,,0,0,7.75,Q,man,True,,True,True,True,False,Queenstown,3,1912-04-11,both,1,Solo (1),,2.169053700369523
 830,1,1,female,62.0,0,0,80.0,,woman,False,B,True,False,False,True,,,,left_only,1,Solo (1),60 o más,4.394449154672439
@@ -837,7 +837,7 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 836,1,1,female,39.0,1,1,83.1583,C,woman,False,E,False,False,False,False,Cherbourg,2,1912-04-10,both,3,2–4,18–39,4.432699549165613
 837,0,3,male,21.0,0,0,8.6625,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.2682524139135403
 838,0,3,male,,0,0,8.05,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.2027647577118348
-839,1,3,male,32.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.051711901657239
+839,1,3,male,32.0,0,0,56.4958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,4.05171190165724
 840,1,1,male,,0,0,29.7,C,man,True,C,True,True,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),,3.4242626545931514
 841,0,3,male,20.0,0,0,7.925,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.188856327665703
 842,0,2,male,16.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),12–17,2.4423470353692043
@@ -863,19 +863,19 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 862,0,2,male,21.0,1,0,11.5,S,man,True,,False,False,True,False,Southampton,1,1912-04-10,both,2,2–4,18–39,2.5257286443082556
 863,1,1,female,48.0,0,0,25.9292,S,woman,False,D,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,3.2932111997353943
 864,0,3,female,,8,2,69.55,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,11,5 o más,,4.256321678298823
-865,0,2,male,24.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
-866,1,2,female,42.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.639057329615259
+865,0,2,male,24.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
+866,1,2,female,42.0,0,0,13.0,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.6390573296152584
 867,1,2,female,27.0,1,0,13.8583,C,woman,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,2.698558631668595
 868,0,1,male,31.0,0,0,50.4958,S,man,True,A,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.941500250945973
 869,0,3,male,,0,0,9.5,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.3513752571634776
-870,1,3,male,4.0,1,1,11.1333,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.4959537387180646
+870,1,3,male,4.0,1,1,11.1333,S,child,False,,False,False,True,False,Southampton,1,1912-04-10,both,3,2–4,0–11,2.495953738718064
 871,0,3,male,26.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
 872,1,1,female,47.0,1,1,52.5542,S,woman,False,D,False,False,False,False,Southampton,1,1912-04-10,both,3,2–4,40–59,3.9806942251907276
 873,0,1,male,33.0,0,0,5.0,S,man,True,B,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,1.791759469228055
 874,0,3,male,47.0,0,0,9.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),40–59,2.302585092994046
 875,1,2,female,28.0,1,0,24.0,C,woman,False,,False,False,True,False,Cherbourg,2,1912-04-10,both,2,2–4,18–39,3.2188758248682006
 876,1,3,female,15.0,0,0,7.225,C,child,False,,True,False,True,False,Cherbourg,2,1912-04-10,both,1,Solo (1),12–17,2.1071782966514356
-877,0,3,male,20.0,0,0,9.8458,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3837779082709787
+877,0,3,male,20.0,0,0,9.8458,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.3837779082709782
 878,0,3,male,19.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
 879,0,3,male,,0,0,7.8958,S,man,True,,True,True,True,False,Southampton,1,1912-04-10,both,1,Solo (1),,2.1855792552411137
 880,1,1,female,56.0,0,1,83.1583,C,woman,False,C,False,False,False,False,Cherbourg,2,1912-04-10,both,2,2–4,40–59,4.432699549165613
@@ -883,9 +883,9 @@ registro_fila,survived,pclass,sex,age,sibsp,parch,fare,embarked,who,adult_male,d
 882,0,3,male,33.0,0,0,7.8958,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.1855792552411137
 883,0,3,female,22.0,0,0,10.5167,S,woman,False,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4437981558973862
 884,0,2,male,28.0,0,0,10.5,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.4423470353692043
-885,0,3,male,25.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.085672091430472
+885,0,3,male,25.0,0,0,7.05,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.0856720914304723
 886,0,3,female,39.0,0,5,29.125,Q,woman,False,,False,False,True,False,Queenstown,3,1912-04-11,both,6,5 o más,18–39,3.405355391810819
-887,0,2,male,27.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.639057329615259
+887,0,2,male,27.0,0,0,13.0,S,man,True,,True,False,True,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,2.6390573296152584
 888,1,1,female,19.0,0,0,30.0,S,woman,False,B,True,False,False,False,Southampton,1,1912-04-10,both,1,Solo (1),18–39,3.4339872044851463
 889,0,3,female,,1,2,23.45,S,woman,False,,False,True,True,False,Southampton,1,1912-04-10,both,4,2–4,,3.196630215920881
 890,1,1,male,26.0,0,0,30.0,C,man,True,C,True,False,False,False,Cherbourg,2,1912-04-10,both,1,Solo (1),18–39,3.4339872044851463

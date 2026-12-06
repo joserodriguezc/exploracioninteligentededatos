@@ -1,5 +1,5 @@
-,variable,regla,control,válidos
-0,family_size,sibsp + parch + 1,entero >= 1,891
-1,family_group,1; 2–4; >=5,categoría ordinal operativa,891
-2,age_group,"[0,12), [12,18), [18,40), [40,60), [60,infinito)",faltantes conservados,714
-3,fare_log1p,ln(1+fare),finito; reversible,891
+,variable,regla,control,válidos,propósito,efecto medido
+0,family_size,sibsp + parch + 1,entero >= 1,891,P4: resumir la familia registrada en una sola variable,rango 1–11; mediana 1
+1,family_group,1; 2–4; >=5,categoría ordinal operativa,891,P4: tasas con grupos de tamaño suficiente,Solo (1): 537; 2–4: 292; 5 o más: 62
+2,age_group,"[0,12), [12,18), [18,40), [40,60), [60,infinito)",faltantes conservados,714,P5: comparar etapas de vida sin imputar,0–11: 68; 12–17: 45; 18–39: 438; 40–59: 137; 60 o más: 26; NA: 177
+3,fare_log1p,ln(1+fare),finito; reversible,891,P2/P6: leer la cola derecha sin borrar extremos,"asimetría 4,79 → 0,39"

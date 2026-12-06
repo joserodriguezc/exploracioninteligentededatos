@@ -1,11 +1,16 @@
 ,id,decisión,motivo,evidencia
-0,D12,Normalizar claves y tipos,Evitar diferencias de formato en el cruce,5.1
-1,D13,"Conservar NA, añadir indicadores y auditar filas",No perder casos útiles ni atribuir identidades,5.2
-2,D14,Cruzar catálogo histórico con left merge many_to_one,Añadir contexto con cardinalidad controlada,5.3–5.5
-3,D15,Crear tamaño familiar y grupos por tamaño,Extender P4 sin optimizar cortes por resultado,6.2; 8.1
-4,D16,Crear intervalos de edad sin imputación,Comparación descriptiva y explícita de faltantes,6.2; 8.1
-5,D17,Conservar tarifa y agregar log1p,Explorar la cola sin borrar extremos,7.1; Figura 7.1
-6,D18,Exportar datos y diccionario,Trazabilidad de la versión preparada,6.1–6.3
-7,D19,"Informar denominadores, Spearman y V de Cramér",Asociaciones descriptivas con medidas pertinentes,8.1–8.5
-8,D20,Tukey y sensibilidad sin cambiar la base,Separar atípicos de errores comprobados,9.1–9.4
-9,D21,Validar cierre desde kernel limpio,Detectar cambios de fuente o inconsistencias,11.1
+0,D4 (S1),Conservar las filas coincidentes,Sin ID no se verifica unicidad; eliminarlas sesga la tasa global,Tablas 5.0 y 9.6
+1,D6/D8 (S1),No imputar edad; excluirla solo en sus cálculos,Falta dependiente de la clase; alcance descriptivo,Tablas 5.0 y 8.2
+2,D7 (S1),"Retirar class, alive y embark_town",Redundancia verificada al 100 %,Tablas 4.4 y 5.2
+3,D9 (S1),Conservar tarifas extremas y describir con mediana,Extremos plausibles; D17 agrega log1p,Tablas 7.1 y 9.3
+4,D10 (S1),No usar deck ni who como sustitutos de edad,Cobertura desigual y derivación desde la edad,Tablas 4.5 y 5.0
+5,D12,Normalizar claves y tipos,Evitar diferencias de formato en el cruce,Tabla 5.1
+6,D13,"Conservar NA, añadir indicadores y auditar filas",No perder casos útiles ni atribuir identidades,Tablas 5.0 y 5.2
+7,D14,Cruzar catálogo histórico con left merge many_to_one,Añadir contexto con cardinalidad controlada,Tablas 5.3–5.5
+8,D15,Crear tamaño familiar y grupos por tamaño,Extender P4 sin optimizar cortes por resultado,Tablas 6.2 y 8.1d–e
+9,D16,Crear intervalos de edad sin imputación,Comparación descriptiva y explícita de faltantes,Tablas 6.2 y 8.1g
+10,D17,Conservar tarifa y agregar log1p (continúa D9),Explorar la cola sin borrar extremos,Tablas 6.2 y 7.1; Figura 7.1
+11,D18,Exportar datos y diccionario,Trazabilidad de la versión preparada,Tablas 6.1–6.3
+12,D19,"Informar denominadores, Spearman y V de Cramér",Asociaciones descriptivas con medidas pertinentes,Tablas 8.1–8.5
+13,D20,Tukey y sensibilidad sin cambiar la base,Separar atípicos de errores comprobados,Tablas 9.1–9.6; Figura 9.1
+14,D21,Validar cierre desde kernel limpio,Detectar cambios de fuente o inconsistencias,Tabla 11.1

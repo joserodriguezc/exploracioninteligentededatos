@@ -1,7 +1,8 @@
-,caso,registros,clasificación,tratamiento
-0,Tarifa cero,15,No verificable como error,No se infiere cortesía ni forma de pago
-1,Tarifa >500,3,"Extremo plausible, exactitud no verificada",Conservar y evaluar sensibilidad
-2,Edad <1,7,Fracción de año plausible,No redondear automáticamente
-3,"Edad >=1 terminada en 0,5",18,Precisión limitada,El registro no permite verificar edad exacta
-4,Tamaño familiar >=5,62,Conteo grande plausible,"Revisar grupos pequeños, no eliminar"
-5,Fuera de dominios revisados,0,Error detectable por estas reglas,Ningún caso exige corrección por estas reglas
+,caso,registros,categoría,evidencia,tratamiento
+0,Fuera de dominios revisados,0,Error de dato,Ningún valor viola las reglas de IV.2,No hay correcciones que aplicar
+1,Tarifa cero,15,Anomalía no verificable,Repartidas entre clases (5/6/4); el motivo no consta,Conservar; no inferir cortesía ni forma de pago
+2,"Edad >=1 terminada en 0,5",18,Anomalía no verificable,Convención de edad estimada; precisión limitada,Conservar; registrar imprecisión
+3,Tarifa señalada por Tukey global,116,Comportamiento significativo (estructural),104 de 116 son de 1.ª clase; reflejan la estructura de precios (Tabla 9.5),"Conservar; mediana, log1p y sensibilidad"
+4,Tarifa >500,3,Comportamiento significativo (estructural),Todas de 1.ª clase,Conservar y evaluar sensibilidad
+5,Edad <1,7,Comportamiento significativo (plausible),Lactantes registrados con fracción de año,No redondear
+6,Tamaño familiar >=5,62,Comportamiento significativo,"Supervivencia 16,13 % frente a 38,38 % global",Conservar; leer con cautela por n pequeño

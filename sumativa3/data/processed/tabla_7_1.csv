@@ -1,0 +1,17 @@
+id,implementación,variables,acción,motivo / evidencia,efecto observado,alternativa descartada
+T1,derivar_variables,fare_per_person,Dividir la tarifa por personas del boleto (titanic3),A2; Tabla 3.4,"asimetría 4,79 → 3,16; máximo 512,33 → 128,08",Contar compañeros solo en la muestra (subestima 207 grupos)
+T2,derivar_variables,"fare_log, fare_pp_log",log1p,H1; A1,"asimetría de fare_pp_log 0,07; 0 registros eliminados",Recortar o eliminar extremos
+T3,ImputadorContextual,age_imputed,Mediana por título × clase,H2; Tabla 4.5,"177 imputados; % en la moda 22,67 (global) → 12,12 (T3)",Mediana global; eliminar filas
+T4,ImputadorContextual,embarked_imputed,Moda (S),A7; Tabla 4.6,2 imputados con marca,Eliminar 2 filas
+T5,crear_preparacion,numéricas seleccionadas,StandardScaler,Escalas dispares; Tabla 4.7,media 0 y DE 1; asimetría sin cambio,RobustScaler
+T6,crear_preparacion,categóricas seleccionadas,One-hot (handle_unknown='ignore'); pclass ordinal,Variables nominales,12 columnas en el conjunto final,Codificación ordinal arbitraria
+V1,derivar_variables,title,Regex sobre name; equivalentes unificados; raros agrupados,H3; Tabla 5.2,"5 niveles; Master 57,50 % vs. Mr 15,67 %",17 títulos sin agrupar
+V2,derivar_variables,"family_size, is_alone, family_group",sibsp + parch + 1; cortes 1 / 2–4 / 5+,H5,"30,35 / 57,88 / 16,13 %",Usar sibsp y parch por separado
+V3,derivar_variables,"ticket_group_size, ticket_group",Conteo de boleto en el manifiesto,A2,"27,03 / 58,59 / 25,00 %",Conteo dentro de la muestra
+V4,derivar_variables,"age_group, is_child",Cortes de la Fase 3 + nivel Sin registro; Master,H2,"Sin registro: 29,38 %",Descartar filas sin edad
+V5,derivar_variables,"cabin_known, deck_group",Letra de cabina; T agrupada en ABC,H6; A6,"Desconocida 29,99 %",Usar deck con 77 % NA
+V6,derivar_variables,"age_missing, embarked_missing",Indicadores de ausencia,H2; A7,conservan la marca tras imputar,Imputar sin marca
+V7,derivar_variables,woman_or_child,Mujer o niño,H3,"72,11 % vs. 16,04 %",—
+V8,derivar_variables,sex_pclass,Combinación sexo_clase,H3–H4,"de 13,54 % a 96,81 %",—
+S1,Tabla 6.6,6 seleccionadas,Criterios C1–C6,Tablas 6.1–6.5,"AUC 0,872 con 12 columnas vs. 0,876 con 53",Usar todas las variables
+S2,Tabla 6.6,alive,Excluir por fuga,C5,"con alive la AUC sería 1,000",—

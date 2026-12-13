@@ -1,0 +1,10 @@
+,inicio de la fase,fin de la fase
+dimensiones,891 × 22,891 × 41 (legible); 891 × 12 (modelo)
+predictores para modelar,8,6
+celdas faltantes en predictores,867,0
+filas con algún faltante en predictores,"709 (79,57 %)","0 (0,00 %)"
+asimetría de la tarifa usada,"4,79","0,07"
+representación,"texto (sex, embarked, deck)","numérica (one-hot + ordinal, escalada)"
+documentación de cada variable,no,"sí: diccionario, esquema y registro"
+duplicados,107 filas repetidas sin explicar,0: son personas distintas (A8)
+anomalías,sin clasificar,10 anomalías clasificadas (Tabla 3.7)

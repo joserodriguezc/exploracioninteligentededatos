@@ -1,0 +1,23 @@
+,dtype,valores únicos,faltantes,% faltante,papel inicial,descripción
+registro_fila,int64,891,0,0.0,identificador,Clave técnica de la fila
+survived,int64,2,0,0.0,objetivo,Variable a explicar (1 = sobrevive)
+pclass,int64,3,0,0.0,predictor candidato,"Clase del boleto, ordinal 1–3"
+sex,str,2,0,0.0,predictor candidato,Sexo registrado
+age,float64,88,177,19.865319865319865,predictor candidato,"Edad en años, con faltantes"
+sibsp,int64,7,0,0.0,predictor candidato,Hermanos o cónyuge a bordo
+parch,int64,7,0,0.0,predictor candidato,Padres o hijos a bordo
+fare,float64,248,0,0.0,predictor candidato,Tarifa del boleto en libras
+embarked,str,3,2,0.22446689113355783,predictor candidato,"Puerto de embarque (C, Q, S)"
+class,str,3,0,0.0,redundante,Repite pclass como texto
+who,str,3,0,0.0,derivada previa,man/woman/child creada por seaborn
+adult_male,bool,2,0,0.0,derivada previa,"Hombre adulto, creada por seaborn"
+deck,str,7,688,77.21661054994388,predictor candidato,"Cubierta, solo para cabinas registradas"
+embark_town,str,3,2,0.22446689113355783,redundante,Repite embarked como nombre
+alive,str,2,0,0.0,fuga,Repite survived como texto
+alone,bool,2,0,0.0,derivada previa,Viaja sin familia
+name,str,891,0,0.0,texto fuente,Nombre con título; fuente de variables
+ticket,str,681,0,0.0,texto fuente,Código del boleto; fuente de grupos
+cabin,str,147,687,77.10437710437711,texto fuente,Cabina; fuente de cubierta
+puerto_fuente,str,3,2,0.22446689113355783,contexto Fase 3,Nombre del puerto (catálogo RMG)
+orden_escala,float64,3,2,0.22446689113355783,contexto Fase 3,Orden de la escala del puerto
+fecha_salida,str,2,2,0.22446689113355783,contexto Fase 3,Fecha de salida del puerto

@@ -1,0 +1,9 @@
+,columna seaborn,columna Kaggle,filas coincidentes,de 891
+0,survived,Survived,891,True
+1,pclass,Pclass,891,True
+2,sex,Sex,891,True
+3,age,Age,891,True
+4,sibsp,SibSp,891,True
+5,parch,Parch,891,True
+6,fare,Fare,891,True
+7,embarked,Embarked,891,True

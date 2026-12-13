@@ -1,3 +1,4 @@
 # Copia congelada del dataset: conservar los bytes exactos (huella SHA-256)
 sumativa1/data/raw/*.csv -text
 sumativa2/data/raw/* -text
+sumativa3/data/raw/* -text

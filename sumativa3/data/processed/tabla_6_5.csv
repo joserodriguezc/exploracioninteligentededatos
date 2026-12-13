@@ -1,0 +1,17 @@
+variable,operación,cambio de AUC,"¿supera 0,005?"
+pclass,quitar de C,-0.0020781647394426672,False
+age_imputed,quitar de C,-0.0073917430481639235,True
+fare_pp_log,quitar de C,0.0007262531222737012,False
+title,quitar de C,-0.10787290417490569,True
+family_group,quitar de C,-0.013867574001352523,True
+age_missing,quitar de C,0.00029576152903787456,False
+ticket_group_size,agregar a C,0.001023050965318295,False
+embarked_imputed,agregar a C,-3.586535241428823e-05,False
+deck_group,agregar a C,0.0008862294310333363,False
+sex_pclass,agregar a C,0.0010971483055999265,False
+ticket_group,agregar a C,-0.002442100087668986,False
+age_group,agregar a C,-0.0023286057506005653,False
+cabin_known,agregar a C,0.0013647690210724095,False
+woman_or_child,agregar a C,0.0014806683887610417,False
+is_child,agregar a C,-0.0005076303284849981,False
+sex (en lugar de title),sustituir en C,-0.011876022715718637,True

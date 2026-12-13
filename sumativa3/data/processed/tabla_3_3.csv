@@ -1,0 +1,9 @@
+variable,coincidencias,de 891
+fare,891,True
+age,891,True
+survived,891,True
+pclass,891,True
+sex,891,True
+embarked,891,True
+sibsp,891,True
+parch,891,True

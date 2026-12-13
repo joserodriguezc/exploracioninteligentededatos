@@ -1,0 +1,8 @@
+variable,origen,dtype,decisión,descripción / regla
+survived,seaborn,int64,Objetivo,"1 = sobrevive, 0 = no sobrevive"
+pclass,seaborn,int64,Priorizada,"Gradiente monótono (H4), completa y ordinal; sustituta de fare_pp_log, pero más interpretable"
+age_imputed,T3,float64,Priorizada,"IM univariada baja, pero aporta en la ablación junto con title (niños); sin NA gracias a T3"
+fare_pp_log,T1 + T2,float64,Conservada,"IM alta, pero redundante con pclass (ρ = −0,81); agrega la variación de tarifa dentro de cada clase"
+title,V1,str,Priorizada,Mayor IM entre las no redundantes; contiene el sexo y distingue a los niños varones; es la que más pesa en la ablación
+family_group,V2,str,Priorizada,"Resume sibsp/parch, conserva la relación no monótona (H5) y aporta en la ablación"
+age_missing,V6,int64,Conservada,Acompaña a T3: permite distinguir la edad imputada de la observada

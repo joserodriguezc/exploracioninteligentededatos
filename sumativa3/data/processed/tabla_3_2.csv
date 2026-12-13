@@ -1,0 +1,9 @@
+id,hallazgo de la Fase 3,evidencia recalculada,decisiones que motiva
+H1,Tarifa muy asimétrica y con extremos,"asimetría 4,79; 116 atípicos IQR globales","T1, T2"
+H2,Edad incompleta y desigual por clase,"177 NA; % NA por clase: 13,9 / 6,0 / 27,7","T3, V1"
+H3,Sexo es la asociación más intensa,"mujeres 74,20 % vs. hombres 18,89 %; V de Cramér 0,543","V1, V7, S"
+H4,Gradiente por clase,"1.ª/2.ª/3.ª: 62,96 / 47,28 / 24,24 %","T6, V8, S"
+H5,Relación no monótona con el tamaño familiar,"solos / 2–4 / 5+: 30,35 / 57,88 / 16,13 %","V2, V3"
+H6,Cubierta casi siempre ausente,"688 NA (77,22 %)",V5
+H7,Atributos de puerto redundantes con embarked,orden y fecha se determinan desde embarked,S
+H8,Coincidencias exactas sin identificador,107 filas repetidas en seaborn,III.2

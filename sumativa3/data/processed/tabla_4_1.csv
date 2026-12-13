@@ -1,0 +1,7 @@
+id,variables,hallazgo que la motiva,operación,propósito
+T1,fare → fare_per_person,"A2: la tarifa es del boleto, no de la persona",División por personas del boleto en titanic3,Llevar la tarifa a una escala individual comparable
+T2,"fare, fare_per_person → *_log",H1/A1: asimetría y extremos de clase alta,log1p(x) = ln(1 + x),Comprimir extremos sin eliminarlos; reversible con expm1
+T3,age → age_imputed,"H2: 177 NA, desiguales por clase","Mediana por título × clase, aprendida en el ajuste",Completar la edad sin borrar la diferencia entre niños y adultos; age_missing conserva la ausencia
+T4,embarked → embarked_imputed,A7: 2 NA no recuperables,Moda (S) aprendida en el ajuste,Evitar perder dos filas; embarked_missing deja la marca
+T5,numéricas → escaladas,"Escalas dispares (años, libras, conteos)",StandardScaler (comparado con RobustScaler),"Media 0 y DE 1 para modelos sensibles a la escala (regresión regularizada, distancias)"
+T6,categóricas → indicadores,"Variables nominales (sexo, título, puerto, cubierta, grupos)",One-hot; pclass se mantiene ordinal,Representación numérica sin imponer un orden inexistente

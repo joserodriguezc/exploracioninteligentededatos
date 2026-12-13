@@ -1,0 +1,9 @@
+id,variable(s),origen,regla de construcción,utilidad analítica esperada
+V1,title,name,"Texto entre la coma y el punto; Mlle/Ms→Miss, Mme→Mrs; resto (Dr, Rev, Col, nobleza…) → Raro","Resume sexo, edad aproximada y estatus social; distingue niños varones (Master) de hombres adultos"
+V2,"family_size, is_alone, family_group","sibsp, parch",sibsp + parch + 1; is_alone = tamaño 1; grupos 1 / 2–4 / 5+,Captura la relación no monótona con la familia (H5) en una sola variable
+V3,"ticket_group_size, ticket_group",ticket + manifiesto titanic3,Personas con el mismo boleto en 1.309 pasajeros; grupos 1 / 2–4 / 5+,"Grupo real de viaje, incluidos amigos, empleados y compañeros fuera de la muestra"
+V4,"age_group, is_child","age, title",Etapas 0–11 / 12–17 / 18–39 / 40–59 / 60+ / Sin registro; niño = edad < 12 o Master,Refleja la prioridad a menores sin depender de que la edad esté registrada
+V5,"cabin_known, deck_group",cabin,Cabina registrada (0/1); cubierta ABC (incluye T) / DE / FG / Desconocida,La disponibilidad de cabina refleja clase y registro; la cubierta indica la cercanía a los botes
+V6,"age_missing, embarked_missing","age, embarked",1 si el valor original falta,"Conserva la información de la ausencia después de imputar (T3, T4)"
+V7,woman_or_child,"sex, is_child",1 si es mujer o niño,Codifica la norma de evacuación 'mujeres y niños primero'
+V8,sex_pclass,"sex, pclass",Combinación sexo_clase (6 niveles),Interacción: la brecha por sexo cambia según la clase (H3–H4)

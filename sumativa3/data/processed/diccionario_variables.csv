@@ -1,0 +1,43 @@
+variable,origen,dtype,decisión,descripción / regla
+registro_fila,Kaggle (PassengerId),int64,Descartada,Identificador técnico; no describe al pasajero
+survived,seaborn,int64,Objetivo,"1 = sobrevive, 0 = no sobrevive"
+pclass,seaborn,int64,Priorizada,"Gradiente monótono (H4), completa y ordinal; sustituta de fare_pp_log, pero más interpretable"
+sex,seaborn,str,Descartada,"title la contiene (V = 0,99) y pierde AUC si la reemplaza; se mantiene en el dataset legible para describir"
+age,seaborn,float64,Descartada,177 NA; reemplazada por age_imputed + age_missing (se conserva para describir)
+sibsp,seaborn,int64,Descartada,Resumida en family_size/family_group
+parch,seaborn,int64,Descartada,Resumida en family_size/family_group
+fare,seaborn,float64,Descartada,Unidad de boleto y asimetría alta; reemplazada por fare_pp_log
+embarked,seaborn,str,Descartada,2 NA; reemplazada por embarked_imputed + marca
+class,seaborn,str,Descartada,Duplicado textual de pclass (V = 1)
+who,seaborn,str,Descartada,Derivación de seaborn con regla no documentada; redundante con title
+adult_male,seaborn,bool,Descartada,"Prácticamente equivale a title = Mr (V = 0,98)"
+deck,seaborn,str,Descartada,Reemplazada por deck_group (agrupa niveles pequeños y recupera la cabina T)
+embark_town,seaborn,str,Descartada,Duplicado textual de embarked (V = 1)
+alive,seaborn,str,Descartada,"Fuga: repite el objetivo (Tabla 6.4, conjunto F)"
+alone,seaborn,bool,Descartada,Idéntica a is_alone
+name,Kaggle,str,Descartada,Texto libre; su información útil queda en title
+ticket,Kaggle,str,Descartada,Código de alta cardinalidad; su información útil queda en ticket_group_size
+cabin,Kaggle,str,Descartada,77 % NA y alta cardinalidad; resumida en cabin_known/deck_group
+puerto_fuente,catálogo RMG,str,Descartada,"Determinado por embarked; contexto de la Fase 3, sin información individual"
+orden_escala,catálogo RMG,float64,Descartada,Determinado por embarked
+fecha_salida,catálogo RMG,str,Descartada,Determinado por embarked
+title_raw,V1,str,Descartada,"17 niveles, varios con un solo caso; agrupada en title"
+title,V1,str,Priorizada,Mayor IM entre las no redundantes; contiene el sexo y distingue a los niños varones; es la que más pesa en la ablación
+family_size,V2,int64,Descartada,Relación no monótona que un modelo lineal no captura; family_group la representa
+is_alone,V2,int64,Descartada,Contenida en family_group (nivel '1')
+family_group,V2,str,Priorizada,"Resume sibsp/parch, conserva la relación no monótona (H5) y aporta en la ablación"
+ticket_group_size,V3 (+ titanic3),int64,En revisión,"Se superpone con family_size (ρ = 0,75), aunque agrega grupos sin parentesco; sin aporte en el modelo lineal"
+ticket_group,V3,str,En revisión,Versión discreta de ticket_group_size; misma razón
+fare_per_person,T1,float64,Descartada,Versión sin T2; reemplazada por fare_pp_log
+fare_log,T2,float64,En revisión,"Alternativa sin T1, solo para comparar"
+fare_pp_log,T1 + T2,float64,Conservada,"IM alta, pero redundante con pclass (ρ = −0,81); agrega la variación de tarifa dentro de cada clase"
+age_group,V4,str,En revisión,"Alternativa discreta de age_imputed; útil para describir, redundante para modelar"
+is_child,V4,int64,En revisión,Contenida en title (Master) y age_imputed
+cabin_known,V5,int64,En revisión,"Relevante, pero V = 0,79 con pclass y sin aporte en la ablación"
+deck_group,V5,str,En revisión,"77 % Desconocida, por lo que repite cabin_known; podría servir con más datos de cabina"
+age_missing,V6,int64,Conservada,Acompaña a T3: permite distinguir la edad imputada de la observada
+embarked_missing,V6,int64,Descartada,"Solo 2 casos (0,22 %): varianza casi nula"
+woman_or_child,V7,int64,En revisión,"Muy relevante, pero queda contenida en title (V = 0,99); útil como regla interpretable"
+sex_pclass,V8,str,En revisión,"Interacción que puede servir a un modelo lineal, pero se superpone con title + pclass; probar al modelar"
+age_imputed,T3,float64,Priorizada,"IM univariada baja, pero aporta en la ablación junto con title (niños); sin NA gracias a T3"
+embarked_imputed,T4,str,En revisión,"Asociación débil, en parte explicada por la clase de cada puerto; sin aporte en la ablación"

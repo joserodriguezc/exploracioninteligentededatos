@@ -1,0 +1,29 @@
+{
+  "consulta": "2026-12-13",
+  "fuentes": [
+    {
+      "archivo": "kaggle_titanic_train.csv",
+      "rol": "Aporta Name, Ticket y Cabin a las mismas 891 filas de la base seaborn (orden idéntico, verificado columna a columna en el notebook §II).",
+      "origen": "Kaggle, competencia 'Titanic - Machine Learning from Disaster', archivo train.csv",
+      "url_origen": "https://www.kaggle.com/competitions/titanic/data",
+      "url_descarga": "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv",
+      "nota_descarga": "Kaggle exige sesión para descargar; se usó un espejo público. Su SHA-256 coincide con el espejo independiente https://raw.githubusercontent.com/agconti/kaggle-titanic/master/data/train.csv.",
+      "licencia": "Reglas de la competencia Kaggle (uso para aprendizaje); no se identificó una licencia abierta explícita. Se atribuye la fuente.",
+      "filas": 891,
+      "columnas": 12,
+      "sha256": "4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7"
+    },
+    {
+      "archivo": "titanic3_vanderbilt.csv",
+      "rol": "Manifiesto ampliado (1.309 pasajeros). Se usa solo para contrastar tarifa, edad y boleto, y para contar el tamaño real de cada grupo de boleto. boat, body y home.dest no se usan como variables (son posteriores al resultado).",
+      "origen": "Vanderbilt University, Department of Biostatistics (F. E. Harrell Jr. y T. Cason), dataset titanic3",
+      "url_origen": "https://hbiostat.org/data/",
+      "url_descarga": "https://hbiostat.org/data/repo/titanic3.csv",
+      "linaje": "Compilado a partir de Encyclopedia Titanica; comparte linaje con los datos de Kaggle, por lo que es un contraste de consistencia y no una confirmación independiente de cada importe.",
+      "licencia": "Distribuido públicamente por el Departamento de Bioestadística de Vanderbilt para docencia; no se identificó una licencia específica. Se atribuye la fuente.",
+      "filas": 1309,
+      "columnas": 14,
+      "sha256": "db6df9666818c69a753cd85d743e01502c8518b00579b6aada0d4fc5a66ccb9d"
+    }
+  ]
+}

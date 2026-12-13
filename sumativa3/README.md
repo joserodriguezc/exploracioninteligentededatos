@@ -11,7 +11,7 @@ Cierre técnico del proyecto. Es un **pipeline exploratorio reproducible** que p
 | **Equipo** | Grupo 10 · José Ignacio Rodríguez Cisternas · Sebastián Eduardo Rojas Araya · Yerko Gallardo Miranda |
 | **Docente** | Sergio Paraíso Medina |
 | **Fecha** | 13 de diciembre de 2026 |
-| **Estado** | Notebook ejecutado (20/20 comprobaciones) · informe PDF de 5 páginas · presentación de 20 diapositivas y guion de video de 20 min |
+| **Estado** | Notebook ejecutado (20/20 comprobaciones) · informe PDF de 5 páginas · presentación de 21 diapositivas y guion de video de 20 min |
 | **Entregables** | [`notebooks/mcdi503_f4_sumativo_grupo10.ipynb`](notebooks/mcdi503_f4_sumativo_grupo10.ipynb) · [`informe/mcdi503_f4_sumativo_grupo10.pdf`](informe/mcdi503_f4_sumativo_grupo10.pdf) · [`presentacion/mcdi503_f4_sumativo_grupo10.pptx`](presentacion/mcdi503_f4_sumativo_grupo10.pptx) · [`presentacion/guion_video.md`](presentacion/guion_video.md) |
 
 ---

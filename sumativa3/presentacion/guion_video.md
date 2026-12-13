@@ -17,8 +17,8 @@ Reparto: José Ignacio: 6:15 · Sebastián: 7:00 · Yerko: 6:45.
 | III. Principales hallazgos exploratorios previos | D6–D8 | Sebastián |
 | IV. Transformaciones y variables derivadas | D9–D12 | Sebastián (D9–D10) · Yerko (D11–D12) |
 | V. Selección preliminar de características | D13–D15 | Yerko |
-| VI. Valor analítico del cierre del proyecto | D16, demo, D17 | Yerko (D16) · Sebastián (demo) · José Ignacio (D17) |
-| VII. Limitaciones y cierre final | D18–D20 | José Ignacio |
+| VI. Valor analítico del cierre del proyecto | D16–D18 | Yerko (D16) · Sebastián (D17) · José Ignacio (D18) |
+| VII. Limitaciones y cierre final | D19–D21 | José Ignacio |
 
 ## Cronograma
 
@@ -40,11 +40,11 @@ Reparto: José Ignacio: 6:15 · Sebastián: 7:00 · Yerko: 6:45.
 | D14 | Menos variables, la misma información útil | Yerko | 13:20 | 1:15 |
 | D15 | Decisión final: 4 priorizadas, 2 conservadas, 10 en revisión, 25 descartadas | Yerko | 14:35 | 0:45 |
 | D16 | Antes y después del pipeline | Yerko | 15:20 | 1:00 |
-| Demo | Demostración del notebook | Sebastián | 16:20 | 1:15 |
-| D17 | Qué aprendimos del problema y para qué sirve | José Ignacio | 17:35 | 0:45 |
-| D18 | Supuestos y limitaciones explícitos | José Ignacio | 18:20 | 0:45 |
-| D19 | Síntesis del recorrido y próximos pasos | José Ignacio | 19:05 | 0:45 |
-| D20 | Referencias | José Ignacio | 19:50 | 0:10 |
+| D17 | Reproducible y verificable de principio a fin | Sebastián | 16:20 | 1:15 |
+| D18 | Qué aprendimos del problema y para qué sirve | José Ignacio | 17:35 | 0:45 |
+| D19 | Supuestos y limitaciones explícitos | José Ignacio | 18:20 | 0:45 |
+| D20 | Síntesis del recorrido y próximos pasos | José Ignacio | 19:05 | 0:45 |
+| D21 | Referencias | José Ignacio | 19:50 | 0:10 |
 | | **Total** | | | **20:00** |
 
 ## Texto por diapositiva
@@ -145,31 +145,31 @@ Esta es la decisión final. Priorizamos el título, la clase, el grupo familiar 
 
 Este es el resultado del pipeline sobre los datos. Al inicio, 709 filas, casi el 80 por ciento, tenían algún faltante en los predictores; al final, ninguna, y la ausencia quedó como variable. La tarifa pasó a la unidad correcta y casi simétrica. Todo quedó numérico y en escala común: una matriz de 891 por 12. Y cada una de las 41 columnas tiene documentados su origen y su decisión. Las 107 filas que parecían duplicados resultaron ser personas distintas.
 
-### Demo. Demostración del notebook
+### D17. Reproducible y verificable de principio a fin
 
 **Sebastián · 1:15 · inicio 16:20**
 
-Abrir `sumativa3/notebooks/mcdi503_f4_sumativo_grupo10.ipynb` ya ejecutado. Mostrar en este orden: (1) §IV.0, la definición única de `derivar_variables()`, `ImputadorContextual` y `crear_preparacion()`; (2) §VII, Tabla 7.2 con las 20 comprobaciones en `True`; (3) §VIII, la carpeta `data/processed/` con `titanic_modelo.csv` y `resumen_ejecucion.json`. Texto sugerido: «Todo lo que vieron sale de este notebook. Se ejecuta de principio a fin con un solo comando y, si alguna cifra citada en el informe o en estas diapositivas cambiara, una de estas 20 comprobaciones fallaría».
+Todo lo que hemos mostrado sale de un único notebook, y cualquiera puede comprobarlo. Para reproducirlo bastan dos comandos: el primero instala las versiones exactas de las librerías, fijadas en el archivo de bloqueo, y el segundo ejecuta el notebook de principio a fin, sin pasos manuales. Antes de leer cualquier dato, el notebook verifica la huella SHA-256 de las cuatro fuentes; si un archivo cambió, se detiene. Al final corre 20 comprobaciones automáticas: que el objetivo y el orden de las filas no cambiaron, que la matriz final no tiene faltantes ni variables de fuga, y que las cifras clave que citamos en el informe y en esta presentación son las que produce la ejecución. Si una falla, el notebook se detiene. Y cada decisión queda en un registro con su motivo, su efecto medido y la alternativa descartada.
 
-### D17. Qué aprendimos del problema y para qué sirve
+### D18. Qué aprendimos del problema y para qué sirve
 
 **José Ignacio · 0:45 · inicio 17:35**
 
-¿Qué aporta el cierre? Primero, entender mejor el problema: la supervivencia se organiza alrededor del título, es decir, sexo y etapa de vida, la clase y el grupo de viaje, y las tarifas extremas son sobre todo estructura de precios y boletos compartidos. Segundo, un dataset preparado y documentado. Y tercero, un pipeline reutilizable y sin fuga, que se puede aplicar al conjunto de prueba sin reescribir pasos.
+¿Qué nos deja este cierre? Tres cosas. La primera es una comprensión más precisa del problema: la supervivencia se ordena en torno al título, que resume sexo y etapa de vida, a la clase y al tamaño del grupo de viaje. Y las tarifas extremas se explican sobre todo por la estructura de precios y los boletos compartidos, aunque cada importe no se puede confirmar. La segunda es un dataset completo y en escala común, donde cada variable tiene una decisión justificada. La tercera es un pipeline reutilizable: como se reajusta dentro de cada partición, no filtra información y se puede aplicar al conjunto de prueba de Kaggle sin reescribir ningún paso.
 
-### D18. Supuestos y limitaciones explícitos
+### D19. Supuestos y limitaciones explícitos
 
 **José Ignacio · 0:45 · inicio 18:20**
 
 Hay que ser claros con los límites. Trabajamos con 891 de 1.309 pasajeros y sin tripulación. Las dos fuentes comparten linaje, así que su coincidencia no confirma cada importe. Suponemos que la tarifa se reparte por igual dentro del boleto y que la edad falta al azar dentro de cada título y clase. La imputación reduce la variabilidad real. La selección se validó con un solo modelo lineal. Y el análisis no es causal.
 
-### D19. Síntesis del recorrido y próximos pasos
+### D20. Síntesis del recorrido y próximos pasos
 
 **José Ignacio · 0:45 · inicio 19:05**
 
 En síntesis, partimos de describir un dataset, aprendimos a diagnosticarlo y explorarlo, y cerramos con un pipeline que transforma, crea y selecciona variables con decisiones documentadas. La continuidad natural es una etapa de modelamiento: comparar modelos lineales y no lineales con la selección final y las variables en revisión, siempre con el pipeline dentro de la validación cruzada, y probar la sensibilidad a la imputación de la edad. Muchas gracias.
 
-### D20. Referencias
+### D21. Referencias
 
 **José Ignacio · 0:10 · inicio 19:50**
 
@@ -177,7 +177,7 @@ Estas son las fuentes de datos y metodológicas usadas. Todo el detalle está en
 
 ## Indicaciones de grabación
 
-- Grabar con la presentación a pantalla completa y la cámara de quien habla visible en una esquina. Cada cambio de integrante se anuncia con una frase de traspaso (por ejemplo: «Sebastián nos cuenta qué dejó el EDA»).
+- Toda la grabación se hace sobre la presentación; no hace falta abrir el notebook. Grabar con la presentación a pantalla completa y la cámara de quien habla visible en una esquina. Cada cambio de integrante se anuncia con una frase de traspaso (por ejemplo: «Sebastián nos cuenta qué dejó el EDA»).
 - En las diapositivas con figura, señalar con el puntero el elemento que se menciona: el límite IQR en la Figura 3.1, la barra C en la Figura 6.2 y el control de fuga en gris.
 - El mensaje sobre anomalías (D7–D8) responde a la retroalimentación de la Sumativa 2 y debe decirse tal cual: las tarifas altas son **plausibles dentro de su clase** y **consistentes entre fuentes**, pero **confirmar cada importe requeriría otra fuente**. No decir «libres de errores».
 - Hablar de asociación, no de causa. «AUC preliminar» siempre con «referencia, no modelo final».

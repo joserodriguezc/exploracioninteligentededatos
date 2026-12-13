@@ -161,7 +161,7 @@ Todo lo que hemos mostrado sale de un único notebook, y cualquiera puede compro
 
 **José Ignacio · 0:45 · inicio 18:20**
 
-Hay que ser claros con los límites. Trabajamos con 891 de 1.309 pasajeros y sin tripulación. Las dos fuentes comparten linaje, así que su coincidencia no confirma cada importe. Suponemos que la tarifa se reparte por igual dentro del boleto y que la edad falta al azar dentro de cada título y clase. La imputación reduce la variabilidad real. La selección se validó con un solo modelo lineal. Y el análisis no es causal.
+Ahora, los límites. Trabajamos con 891 de los 1.309 pasajeros, sin tripulación. Sobre las tarifas: Kaggle y titanic3 se compilaron a partir de la misma fuente, la Encyclopedia Titanica. Por eso, que coincidan solo descarta errores al copiar los datos: si un importe ya venía mal en el origen, estaría mal en las dos. Confirmarlo exigiría los registros originales de venta. Además, suponemos que el importe se reparte por igual dentro de cada boleto y que la edad falta al azar dentro de cada título y clase. La selección se validó con un solo modelo lineal. Y lo que mostramos son asociaciones, no causas.
 
 ### D20. Síntesis del recorrido y próximos pasos
 

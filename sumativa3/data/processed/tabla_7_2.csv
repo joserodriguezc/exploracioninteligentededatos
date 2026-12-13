@@ -1,0 +1,21 @@
+,cumple
+Huellas SHA-256 de las cuatro fuentes,True
+Fuentes originales sin modificar en memoria,True
+Kaggle alineado con seaborn en 8 columnas,True
+891 registros y 342 sobrevivientes en cada etapa,True
+Orden de filas conservado,True
+Objetivo intacto,True
+T1/T2 reversibles,True
+T3: edad observada sin cambios,True
+Sin faltantes en la matriz de modelado,True
+Matriz de modelado: 891 × 12,True
+Sin variables de fuga en la selección,True
+Toda variable tiene decisión documentada,True
+Cifra citada: 104 de 116 atípicos globales en 1.ª clase,True
+Cifra citada: 928 de 929 boletos con tarifa única,True
+Cifra citada: 207 pasajeros con compañeros fuera de la muestra,True
+"Cifra citada: asimetría 4,79 → 3,16 → 0,07",True
+"Cifra citada: % en la moda 22,67 → 12,12",True
+"Cifra citada: Master 57,50 % vs. Mr 15,67 %",True
+"Cifra citada: AUC A / C / E / F = 0,855 / 0,872 / 0,876 / 1,000",True
+Cifra citada: decisiones 4 / 2 / 10 / 25,True

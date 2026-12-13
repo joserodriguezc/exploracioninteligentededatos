@@ -13,3 +13,6 @@ __pycache__/
 
 # Archivos temporales de Office (documento abierto en Word)
 ~$*
+
+# Notas de trabajo locales (no se versionan)
+sumativa3/PLAN.md

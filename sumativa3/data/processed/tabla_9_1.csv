@@ -1,0 +1,7 @@
+id,supuesto,estado / respaldo
+S-a,Kaggle `train.csv` y seaborn describen a las mismas 891 personas en el mismo orden,Verificado en 8 columnas (Tabla 2.2)
+S-b,La tarifa de un boleto se reparte por igual entre sus titulares (T1),No verificable; plausible por la regla de tarifa única por boleto (Tabla 3.4)
+S-c,El conteo de titanic3 representa el grupo real de cada boleto,"titanic3 cubre 1.309 pasajeros, prácticamente todo el pasaje; sin tripulación. Si faltara algún compañero, el grupo se subestima"
+S-d,La edad falta al azar dentro de cada título × clase (MAR condicional),No verificable; age_missing permite que un modelo detecte si no se cumple
+S-e,El puerto de los 2 casos sin dato es Southampton (moda),Supuesto sin evidencia individual; impacto mínimo
+S-f,Una relación preliminar con un modelo lineal orienta la selección para otros modelos,Parcial: las variables en revisión deben probarse con modelos no lineales

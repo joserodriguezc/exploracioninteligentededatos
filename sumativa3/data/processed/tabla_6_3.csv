@@ -1,0 +1,7 @@
+familia,variables que miden lo mismo,representante y motivo
+Sexo y etapa de vida,"sex, title, who, adult_male, woman_or_child, is_child, sex_pclass","title: contiene el sexo (Mr/Master = hombres, Mrs/Miss = mujeres) y además distingue a los niños varones; who y adult_male son derivaciones de seaborn con reglas no documentadas"
+Clase y cabina,"pclass, class, cabin_known, deck_group, deck","pclass (ordinal, completa, gradiente claro); cabin_known (V = 0,79 con pclass) y deck_group (repite cabin_known) quedan en revisión"
+Tarifa,"fare, fare_log, fare_per_person, fare_pp_log","fare_pp_log: unidad correcta (T1) y forma casi simétrica (T2); las otras tres son versiones de la misma medida. Además, ρ = −0,81 con pclass"
+Familia y grupo de viaje,"sibsp, parch, family_size, is_alone, alone, family_group, ticket_group, ticket_group_size",family_group: resume sibsp y parch y conserva la forma no monótona; el grupo de boleto queda en revisión porque se superpone pero agrega viajeros sin parentesco
+Edad,"age, age_imputed, age_group, age_missing",age_imputed + age_missing: completa sin perder la marca de ausencia; age_group es una alternativa discreta
+Puerto,"embarked, embarked_imputed, embark_town, puerto_fuente, orden_escala, fecha_salida",embarked_imputed (en revisión): los otros atributos se determinan por completo desde el puerto (V = 1)

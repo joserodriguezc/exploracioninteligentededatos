@@ -1,0 +1,42 @@
+variable,decisión,criterios,justificación,IM,asociación,% faltante,cambio AUC (ablación)
+title,Priorizada,"C1, C2, C6",Mayor IM entre las no redundantes; contiene el sexo y distingue a los niños varones; es la que más pesa en la ablación,0.1683844224169574,0.5686519556671799,0.0,-0.10787290417490569
+pclass,Priorizada,"C1, C3, C4","Gradiente monótono (H4), completa y ordinal; sustituta de fare_pp_log, pero más interpretable",0.05810725269032263,0.33981738800531175,0.0,-0.0020781647394426672
+family_group,Priorizada,"C1, C2, C6","Resume sibsp/parch, conserva la relación no monótona (H5) y aporta en la ablación",0.04214049755271846,0.28923299057355023,0.0,-0.013867574001352523
+age_imputed,Priorizada,"C3, C4, C6","IM univariada baja, pero aporta en la ablación junto con title (niños); sin NA gracias a T3",0.032190275411499325,0.06275571257107386,0.0,-0.0073917430481639235
+fare_pp_log,Conservada,"C1, C2","IM alta, pero redundante con pclass (ρ = −0,81); agrega la variación de tarifa dentro de cada clase",0.11590510071423488,0.3062191138464164,0.0,0.0007262531222737012
+age_missing,Conservada,"C3, C4",Acompaña a T3: permite distinguir la edad imputada de la observada,0.0043714633535792136,0.09219652324217222,0.0,0.00029576152903787456
+sex_pclass,En revisión,"C2, C6","Interacción que puede servir a un modelo lineal, pero se superpone con title + pclass; probar al modelar",0.2180461495483969,0.6273555462132174,0.0,0.0010971483055999265
+woman_or_child,En revisión,"C1, C2","Muy relevante, pero queda contenida en title (V = 0,99); útil como regla interpretable",0.16514861221827512,0.5644320103617262,0.0,0.0014806683887610417
+fare_log,En revisión,C2,"Alternativa sin T1, solo para comparar",0.12295544028123495,0.32986212869680726,0.0,
+ticket_group_size,En revisión,"C2, C6","Se superpone con family_size (ρ = 0,75), aunque agrega grupos sin parentesco; sin aporte en el modelo lineal",0.0786141612583191,0.06496221004654311,0.0,0.001023050965318295
+deck_group,En revisión,"C2, C4","77 % Desconocida, por lo que repite cabin_known; podría servir con más datos de cabina",0.0512220607816743,0.32249638760715443,0.0,0.0008862294310333363
+ticket_group,En revisión,"C2, C6",Versión discreta de ticket_group_size; misma razón,0.04969974843971749,0.31581172664312146,0.0,-0.002442100087668986
+cabin_known,En revisión,"C2, C6","Relevante, pero V = 0,79 con pclass y sin aporte en la ablación",0.04927010888325087,0.31691152311229603,0.0,0.0013647690210724095
+embarked_imputed,En revisión,"C1, C6","Asociación débil, en parte explicada por la clase de cada puerto; sin aporte en la ablación",0.014233249756964342,0.17070676639164276,0.0,-3.586535241428823e-05
+age_group,En revisión,"C2, C3","Alternativa discreta de age_imputed; útil para describir, redundante para modelar",0.011168488215074601,0.14989858578993592,0.0,-0.0023286057506005653
+is_child,En revisión,C2,Contenida en title (Master) y age_imputed,0.006698409721303533,0.11763628271102651,0.0,-0.0005076303284849981
+alive,Descartada,C5,"Fuga: repite el objetivo (Tabla 6.4, conjunto F)",0.6659119735267651,1.0,0.0,
+who,Descartada,"C2, C3",Derivación de seaborn con regla no documentada; redundante con title,0.1652045433977703,0.5644967866491237,0.0,
+adult_male,Descartada,"C2, C3","Prácticamente equivale a title = Mr (V = 0,98)",0.16057724254052017,0.5570800422053259,0.0,
+sex,Descartada,"C2, C6","title la contiene (V = 0,99) y pierde AUC si la reemplaza; se mantiene en el dataset legible para describir",0.15087048925218183,0.5433513806577551,0.0,
+fare,Descartada,"C2, C4",Unidad de boleto y asimetría alta; reemplazada por fare_pp_log,0.1235317678682577,0.2573065223849624,0.0,
+fare_per_person,Descartada,"C2, C4",Versión sin T2; reemplazada por fare_pp_log,0.1162154468524248,0.2883374073935887,0.0,
+class,Descartada,C2,Duplicado textual de pclass (V = 1),0.05810725269032263,0.33981738800531175,0.0,
+deck,Descartada,"C2, C4",Reemplazada por deck_group (agrupa niveles pequeños y recupera la cabina T),0.05472187082167869,0.33297041374790065,77.21661054994388,
+family_size,Descartada,"C2, C3",Relación no monótona que un modelo lineal no captura; family_group la representa,0.04841925649146539,0.01663898928274526,0.0,
+sibsp,Descartada,C2,Resumida en family_size/family_group,0.024192476763929216,0.03532249888573552,0.0,
+age,Descartada,C4,177 NA; reemplazada por age_imputed + age_missing (se conserva para describir),0.022721189886358406,0.07722109457217767,19.865319865319865,
+alone,Descartada,C2,Idéntica a is_alone,0.020592637551491433,0.20336708569989195,0.0,
+is_alone,Descartada,C2,Contenida en family_group (nivel '1'),0.020592637551491433,0.20336708569989195,0.0,
+embark_town,Descartada,C2,Duplicado textual de embarked (V = 1),0.016668173124891522,0.1824838421006846,0.22446689113355783,
+puerto_fuente,Descartada,C2,"Determinado por embarked; contexto de la Fase 3, sin información individual",0.016668173124891522,0.1824838421006846,0.22446689113355783,
+orden_escala,Descartada,C2,Determinado por embarked,0.016668173124891522,0.1824838421006846,0.22446689113355783,
+parch,Descartada,C2,Resumida en family_size/family_group,0.009616127177211053,0.08162940708348346,0.0,
+fecha_salida,Descartada,C2,Determinado por embarked,0.002163642819714819,0.060265157594921716,0.22446689113355783,
+embarked_missing,Descartada,C4,"Solo 2 casos (0,22 %): varianza casi nula",0.002153401141065008,0.06009484737835665,0.0,
+embarked,Descartada,C4,2 NA; reemplazada por embarked_imputed + marca,,,,
+name,Descartada,"C3, C4",Texto libre; su información útil queda en title,,,,
+ticket,Descartada,"C3, C4",Código de alta cardinalidad; su información útil queda en ticket_group_size,,,,
+cabin,Descartada,C4,77 % NA y alta cardinalidad; resumida en cabin_known/deck_group,,,,
+title_raw,Descartada,C4,"17 niveles, varios con un solo caso; agrupada en title",,,,
+registro_fila,Descartada,C5,Identificador técnico; no describe al pasajero,,,,

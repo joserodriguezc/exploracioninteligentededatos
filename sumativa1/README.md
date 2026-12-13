@@ -2,14 +2,17 @@
 
 **MCDI503 · Exploración Inteligente para la Ciencia de Datos** — Avance del Proyecto, Fase 1 (Evaluación Sumativa 1)
 
+[← Proyecto](../README.md) · [Sumativa 2 →](../sumativa2/README.md)
+
 Análisis exploratorio de datos (EDA) **reproducible y documentado** del conjunto `titanic`. Caracteriza la calidad de los datos y describe cómo se distribuyen la edad, la tarifa y la supervivencia observada según sexo y clase. Cada decisión queda registrada con su motivo y su resultado intermedio, y cada cifra citada se verifica automáticamente al final de la ejecución.
 
 | Campo | Detalle |
-|---|---|
-| **Equipo** | Grupo 10 · José Ignacio Rodríguez Cisternas · Sebastian Andrés Rojas Araya · Yerko Gallardo Miranda |
+| --- | --- |
+| **Equipo** | Grupo 10 · José Ignacio Rodríguez Cisternas · Sebastián Eduardo Rojas Araya · Yerko Gallardo Miranda |
 | **Docente** | Sergio Paraíso Medina |
 | **Fecha** | 29 de noviembre de 2026 |
-| **Entregables** | `mcdi503_f1_sumativo_grupo10.ipynb` (notebook ejecutado) · `mcdi503_f1_sumativo_grupo10.pdf` (informe de 3 páginas) |
+| **Estado** | Entregada y evaluada. Los archivos se conservan tal como se entregaron. |
+| **Entregables** | [`notebooks/mcdi503_f1_sumativo_grupo10.ipynb`](notebooks/mcdi503_f1_sumativo_grupo10.ipynb) (notebook ejecutado) · [`informe/mcdi503_f1_sumativo_grupo10.pdf`](informe/mcdi503_f1_sumativo_grupo10.pdf) (informe de 3 páginas) |
 
 ---
 
@@ -18,7 +21,7 @@ Análisis exploratorio de datos (EDA) **reproducible y documentado** del conjunt
 > Caracterizar la estructura y la calidad del conjunto de datos `titanic` y describir cómo se distribuyen la edad, la tarifa y la supervivencia observada según sexo y clase, con decisiones documentadas y un flujo reproducible de principio a fin.
 
 | Id | Pregunta exploratoria | Dónde se responde |
-|---|---|---|
+| --- | --- | --- |
 | **P1** | ¿Qué problemas de calidad presentan las variables clave y cómo condicionan el análisis? | §III.4 → §VI.1 |
 | **P2** | ¿Cómo se distribuyen la edad y la tarifa? | §IV.1 → §VI.2 |
 | **P3** | ¿Cómo varía la supervivencia observada según sexo y clase? | §IV.3 → §VI.3 |
@@ -33,18 +36,18 @@ Análisis exploratorio de datos (EDA) **reproducible y documentado** del conjunt
 
 ## Estructura del repositorio
 
-```
+```text
 sumativa1/
 ├── notebooks/
 │   └── mcdi503_f1_sumativo_grupo10.ipynb   # notebook ejecutado (secciones I–VIII)
-├── informe/                                # fuente del informe PDF (plantilla institucional, apartados I–IX)
+├── informe/                                # informe PDF (plantilla institucional, apartados I–IX) y borrador DOCX
 ├── data/raw/
 │   └── titanic_seaborn.csv                 # copia congelada de la fuente
-└── docs/                                   # instrucciones, rúbrica y plantilla de la evaluación
+└── docs/                                   # planificación, instrucciones, rúbrica y plantilla de la evaluación
 ```
 
 | Sección del notebook | Contenido |
-|---|---|
+| --- | --- |
 | I. Identificación | Proyecto, equipo, datos y propósito |
 | II. Contexto y objetivo | Problema, objetivo, P1–P3, alcance, supuestos y limitaciones preliminares |
 | III. Carga y revisión | Entorno, carga verificada, diccionario de variables y diagnóstico de calidad en cuatro dimensiones |
@@ -59,7 +62,7 @@ sumativa1/
 Requiere [uv](https://docs.astral.sh/uv/). Desde la raíz del repositorio:
 
 ```bash
-uv sync      # instala Python 3.14 y las versiones exactas fijadas en uv.lock
+uv sync --frozen   # instala Python 3.14 y las versiones exactas fijadas en uv.lock
 uv run jupyter nbconvert --to notebook --execute --inplace sumativa1/notebooks/mcdi503_f1_sumativo_grupo10.ipynb
 ```
 
@@ -99,7 +102,7 @@ Son **asociaciones descriptivas** de esta muestra. No identifican efectos causal
 ## Decisiones exploratorias
 
 | Id | Decisión | Efecto verificado |
-|---|---|---|
+| --- | --- | --- |
 | D1–D3 | Usar `titanic`; cargar una copia congelada verificada con SHA-256; conservar `df_raw` intacto | Entrada idéntica en cada ejecución |
 | D4 | Conservar las 107 filas repetidas | Se evita un sesgo de +2,82 pp en la supervivencia |
 | D5, D7 | Retirar `class`, `alive` y `embark_town`, que son 100 % redundantes | 15 → 12 columnas |
@@ -117,7 +120,9 @@ El registro completo, con el motivo y la sección de cada decisión, está en §
 - La unicidad de los pasajeros no se puede verificar sin un identificador.
 - P3 no controla variables confusoras, y la interacción entre sexo y clase no se evalúa formalmente.
 
-Las fases siguientes abordarán el tratamiento de la edad, la verificación de la unicidad con la versión de Kaggle (que incluye nombre, ticket y `PassengerId`), las variables familiares y de embarque, y la evaluación formal de la interacción entre sexo y clase (§VII.3).
+Las fases siguientes abordarían el tratamiento de la edad, la verificación de la unicidad con la versión de Kaggle (que incluye nombre, ticket y `PassengerId`), las variables familiares y de embarque, y la evaluación formal de la interacción entre sexo y clase (§VII.3).
+
+**Continuidad:** la [Sumativa 2](../sumativa2/README.md) abordó la preparación de los datos, las variables familiares y de embarque, y las anomalías. La [Sumativa 3](../sumativa3/README.md) verificó la unicidad con los nombres de Kaggle (las 107 filas repetidas son personas distintas), imputó la edad por título × clase con un indicador de ausencia y midió la interacción sexo × clase como variable derivada (`sex_pclass`).
 
 ## Stack
 

@@ -1,0 +1,207 @@
+{
+  "registro_fila": {
+    "dtype": "int64",
+    "origen": "Kaggle (PassengerId)",
+    "decision": "Descartada"
+  },
+  "survived": {
+    "dtype": "int64",
+    "origen": "seaborn",
+    "decision": "Objetivo"
+  },
+  "pclass": {
+    "dtype": "int64",
+    "origen": "seaborn",
+    "decision": "Priorizada"
+  },
+  "sex": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "age": {
+    "dtype": "float64",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "sibsp": {
+    "dtype": "int64",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "parch": {
+    "dtype": "int64",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "fare": {
+    "dtype": "float64",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "embarked": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "class": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "who": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "adult_male": {
+    "dtype": "bool",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "deck": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "embark_town": {
+    "dtype": "str",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "alone": {
+    "dtype": "bool",
+    "origen": "seaborn",
+    "decision": "Descartada"
+  },
+  "name": {
+    "dtype": "str",
+    "origen": "Kaggle",
+    "decision": "Descartada"
+  },
+  "ticket": {
+    "dtype": "str",
+    "origen": "Kaggle",
+    "decision": "Descartada"
+  },
+  "cabin": {
+    "dtype": "str",
+    "origen": "Kaggle",
+    "decision": "Descartada"
+  },
+  "puerto_fuente": {
+    "dtype": "str",
+    "origen": "catálogo RMG",
+    "decision": "Descartada"
+  },
+  "orden_escala": {
+    "dtype": "float64",
+    "origen": "catálogo RMG",
+    "decision": "Descartada"
+  },
+  "fecha_salida": {
+    "dtype": "str",
+    "origen": "catálogo RMG",
+    "decision": "Descartada"
+  },
+  "title_raw": {
+    "dtype": "str",
+    "origen": "V1",
+    "decision": "Descartada"
+  },
+  "title": {
+    "dtype": "str",
+    "origen": "V1",
+    "decision": "Priorizada"
+  },
+  "family_size": {
+    "dtype": "int64",
+    "origen": "V2",
+    "decision": "Descartada"
+  },
+  "is_alone": {
+    "dtype": "int64",
+    "origen": "V2",
+    "decision": "Descartada"
+  },
+  "family_group": {
+    "dtype": "str",
+    "origen": "V2",
+    "decision": "Priorizada"
+  },
+  "ticket_group_size": {
+    "dtype": "int64",
+    "origen": "V3 (+ titanic3)",
+    "decision": "En revisión"
+  },
+  "ticket_group": {
+    "dtype": "str",
+    "origen": "V3",
+    "decision": "En revisión"
+  },
+  "fare_per_person": {
+    "dtype": "float64",
+    "origen": "T1",
+    "decision": "Descartada"
+  },
+  "fare_log": {
+    "dtype": "float64",
+    "origen": "T2",
+    "decision": "En revisión"
+  },
+  "fare_pp_log": {
+    "dtype": "float64",
+    "origen": "T1 + T2",
+    "decision": "Conservada"
+  },
+  "age_group": {
+    "dtype": "str",
+    "origen": "V4",
+    "decision": "En revisión"
+  },
+  "is_child": {
+    "dtype": "int64",
+    "origen": "V4",
+    "decision": "En revisión"
+  },
+  "cabin_known": {
+    "dtype": "int64",
+    "origen": "V5",
+    "decision": "En revisión"
+  },
+  "deck_group": {
+    "dtype": "str",
+    "origen": "V5",
+    "decision": "En revisión"
+  },
+  "age_missing": {
+    "dtype": "int64",
+    "origen": "V6",
+    "decision": "Conservada"
+  },
+  "embarked_missing": {
+    "dtype": "int64",
+    "origen": "V6",
+    "decision": "Descartada"
+  },
+  "woman_or_child": {
+    "dtype": "int64",
+    "origen": "V7",
+    "decision": "En revisión"
+  },
+  "sex_pclass": {
+    "dtype": "str",
+    "origen": "V8",
+    "decision": "En revisión"
+  },
+  "age_imputed": {
+    "dtype": "float64",
+    "origen": "T3",
+    "decision": "Priorizada"
+  },
+  "embarked_imputed": {
+    "dtype": "str",
+    "origen": "T4",
+    "decision": "En revisión"
+  }
+}

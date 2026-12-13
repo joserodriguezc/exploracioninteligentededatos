@@ -1,0 +1,7 @@
+id,limitación,evidencia,consecuencia
+L1,Muestra parcial,891 de los 1.309 pasajeros de titanic3; sin tripulación,"Las tasas describen la muestra, no a toda la población a bordo"
+L2,Fuentes del mismo linaje,Kaggle y titanic3 coinciden en 891/891,La consistencia no confirma cada importe ni cada edad; para eso harían falta registros primarios
+L3,Imputación,177 edades imputadas,"Reduce la variabilidad real; un modelo final debería probar la sensibilidad (p. ej., imputación múltiple)"
+L4,Selección con un solo modelo,"Regresión logística, AUC 5 × 5","Las diferencias < 0,005 no son concluyentes; la selección es preliminar"
+L5,Parámetros ajustados con 891 filas,Dataset exportado,Sirven para describir; para evaluar deben reajustarse dentro de cada partición
+L6,Sin causalidad,Asociaciones descriptivas,"Clase, sexo y tarifa están entrelazados; no se aíslan efectos"

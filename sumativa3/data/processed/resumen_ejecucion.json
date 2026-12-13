@@ -1,0 +1,152 @@
+{
+  "filas": 891,
+  "columnas_legible": 41,
+  "columnas_modelo": 12,
+  "sobrevivientes": 342,
+  "fuentes_sha256": {
+    "seaborn": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+    "kaggle": "4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7",
+    "titanic3": "db6df9666818c69a753cd85d743e01502c8518b00579b6aada0d4fc5a66ccb9d",
+    "catalogo": "721cd897f4d280291901a1c0141ea470651811b31287323e2057cabd903237e6"
+  },
+  "seleccion": {
+    "numericas": [
+      "pclass",
+      "age_imputed",
+      "fare_pp_log"
+    ],
+    "categoricas": [
+      "title",
+      "family_group"
+    ],
+    "binarias": [
+      "age_missing"
+    ]
+  },
+  "en_revision": {
+    "numericas": [
+      "ticket_group_size"
+    ],
+    "categoricas": [
+      "embarked_imputed",
+      "deck_group",
+      "sex_pclass",
+      "ticket_group",
+      "age_group"
+    ],
+    "binarias": [
+      "cabin_known",
+      "woman_or_child",
+      "is_child"
+    ]
+  },
+  "parametros_ajustados": {
+    "T3_medianas_titulo_clase": {
+      "Master|1": 4.0,
+      "Master|2": 1.0,
+      "Master|3": 4.0,
+      "Miss|1": 30.0,
+      "Miss|2": 24.0,
+      "Miss|3": 18.0,
+      "Mr|1": 40.0,
+      "Mr|2": 31.0,
+      "Mr|3": 26.0,
+      "Mrs|1": 40.0,
+      "Mrs|2": 32.0,
+      "Mrs|3": 31.0,
+      "Raro|1": 48.5,
+      "Raro|2": 46.5
+    },
+    "T3_mediana_global": 28.0,
+    "T4_moda_puerto": "S",
+    "T5_media": {
+      "pclass": 2.308642,
+      "age_imputed": 29.135432,
+      "fare_pp_log": 2.489616
+    },
+    "T5_escala": {
+      "pclass": 0.835602,
+      "age_imputed": 13.483311,
+      "fare_pp_log": 0.692246
+    },
+    "T6_columnas": [
+      "pclass",
+      "age_imputed",
+      "fare_pp_log",
+      "title_Master",
+      "title_Miss",
+      "title_Mr",
+      "title_Mrs",
+      "title_Raro",
+      "family_group_1",
+      "family_group_2–4",
+      "family_group_5+",
+      "age_missing"
+    ]
+  },
+  "tablas": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "5.1",
+    "5.2",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "7.1",
+    "7.2",
+    "8.1",
+    "8.2",
+    "8.3"
+  ],
+  "figuras": [
+    "3.1",
+    "4.1",
+    "4.2",
+    "5.1",
+    "6.1",
+    "6.2",
+    "6.3",
+    "7.1",
+    "8.1"
+  ],
+  "comprobaciones": {
+    "Huellas SHA-256 de las cuatro fuentes": true,
+    "Fuentes originales sin modificar en memoria": true,
+    "Kaggle alineado con seaborn en 8 columnas": true,
+    "891 registros y 342 sobrevivientes en cada etapa": true,
+    "Orden de filas conservado": true,
+    "Objetivo intacto": true,
+    "T1/T2 reversibles": true,
+    "T3: edad observada sin cambios": true,
+    "Sin faltantes en la matriz de modelado": true,
+    "Matriz de modelado: 891 × 12": true,
+    "Sin variables de fuga en la selección": true,
+    "Toda variable tiene decisión documentada": true,
+    "Cifra citada: 104 de 116 atípicos globales en 1.ª clase": true,
+    "Cifra citada: 928 de 929 boletos con tarifa única": true,
+    "Cifra citada: 207 pasajeros con compañeros fuera de la muestra": true,
+    "Cifra citada: asimetría 4,79 → 3,16 → 0,07": true,
+    "Cifra citada: % en la moda 22,67 → 12,12": true,
+    "Cifra citada: Master 57,50 % vs. Mr 15,67 %": true,
+    "Cifra citada: AUC A / C / E / F = 0,855 / 0,872 / 0,876 / 1,000": true,
+    "Cifra citada: decisiones 4 / 2 / 10 / 25": true
+  }
+}
